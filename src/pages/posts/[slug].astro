@@ -51,7 +51,11 @@ const archiveName = post.data.importedFrom === 'blogger' && coll ? coll.name + '
     <div class="prose">
       <Content />
     </div>
-    {post.data.sourceUrl && (
+    {post.data.sourceUrl && post.data.importedFrom === 'guardianlife' ? (
+      <p class="archive-note mono" data-pagefind-ignore>
+        First published in <a href={post.data.sourceUrl}>The Guardian Life</a>.
+      </p>
+    ) : post.data.sourceUrl && (
       <p class="archive-note mono" data-pagefind-ignore>
         Archived from {archiveName}. Originally published at <a href={post.data.sourceUrl}>{post.data.sourceUrl.replace(/^https?:\/\//, '')}</a>.
       </p>

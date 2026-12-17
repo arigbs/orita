@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-12-17T12:34:17.412Z",
+  "feed": "/workspace/guardianlife/all.json",
+  "downloaded": 3,
+  "broken": [],
+  "posts": [
+    {
+      "slug": "2010-05-who-gets-terra-kultures-nod-for-phase-2",
+      "title": "Who gets  Terra Kulture’s nod for phase 2?",
+      "published": "2010-05-10T04:25:00.000-07:00",
+      "sourceUrl": "https://theguardianlifemagazine.blogspot.com/2010/05/who-gets-terra-kultures-nod-for-phase-2.html",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2009-09-ibadan-sleuths-pilgrimage",
+      "title": "Ibadan... The Sleuth’s pilgrimage",
+      "published": "2009-09-27T03:08:00.000-07:00",
+      "sourceUrl": "https://theguardianlifemagazine.blogspot.com/2009/09/ibadan-sleuths-pilgrimage.html",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2009-09-just-before-theatre-of-absurd",
+      "title": "…Just before the Theatre of absurd",
+      "published": "2009-09-08T05:53:00.000-07:00",
+      "sourceUrl": "https://theguardianlifemagazine.blogspot.com/2009/09/just-before-theatre-of-absurd.html",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2009-03-beauty-in-railway-junkyard",
+      "title": "Beauty in Railway Junkyard",
+      "published": "2009-03-17T08:42:00.000-07:00",
+      "sourceUrl": "https://theguardianlifemagazine.blogspot.com/2009/03/beauty-in-railway-junkyard.html",
+      "images": 1,
+      "localImages": 1
+    }
+  ]
+}

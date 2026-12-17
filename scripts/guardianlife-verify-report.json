@@ -1,0 +1,47 @@
+{
+  "posts": 4,
+  "pass": 4,
+  "fail": 0,
+  "imagesExpected": 4,
+  "imagesLocal": 4,
+  "imagesBrokenUpstream": [],
+  "results": [
+    {
+      "file": "2010-05-who-gets-terra-kultures-nod-for-phase-2.md",
+      "title": "Who gets  Terra Kulture’s nod for phase 2?",
+      "published": "2010-05-10T04:25:00.000-07:00",
+      "tokens": 670,
+      "images": 1,
+      "localImages": 1,
+      "ok": true
+    },
+    {
+      "file": "2009-09-ibadan-sleuths-pilgrimage.md",
+      "title": "Ibadan... The Sleuth’s pilgrimage",
+      "published": "2009-09-27T03:08:00.000-07:00",
+      "tokens": 206,
+      "images": 1,
+      "localImages": 1,
+      "ok": true
+    },
+    {
+      "file": "2009-09-just-before-theatre-of-absurd.md",
+      "title": "…Just before the Theatre of absurd",
+      "published": "2009-09-08T05:53:00.000-07:00",
+      "tokens": 412,
+      "images": 1,
+      "localImages": 1,
+      "ok": true
+    },
+    {
+      "file": "2009-03-beauty-in-railway-junkyard.md",
+      "title": "Beauty in Railway Junkyard",
+      "published": "2009-03-17T08:42:00.000-07:00",
+      "tokens": 1042,
+      "images": 1,
+      "localImages": 1,
+      "ok": true
+    }
+  ],
+  "failures": []
+}

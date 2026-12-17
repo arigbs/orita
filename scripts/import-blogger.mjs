@@ -137,7 +137,7 @@ async function downloadImage(url, slug, index, report) {
  * Rewrite Blogger HTML into clean, semantic HTML before Markdown conversion.
  * Only structure/attributes change; text nodes are never edited.
  */
-async function cleanHtml(html, slug, report, stats) {
+export async function cleanHtml(html, slug, report, stats) {
   const $ = cheerio.load('<root>' + html + '</root>', null, false);
   $('script,style,noscript').remove();
 
@@ -244,7 +244,7 @@ function lastText(node) {
   return null;
 }
 
-function buildTurndown() {
+export function buildTurndown() {
   const td = new TurndownService({ headingStyle: 'atx', codeBlockStyle: 'fenced', bulletListMarker: '-', emDelimiter: '*', strongDelimiter: '**' });
   // Hard line breaks are emitted as inline <br> so they survive at paragraph edges.
   td.addRule('br', { filter: 'br', replacement: () => '<br>' });
