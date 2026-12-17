@@ -3,7 +3,7 @@ title: "…Just before the Theatre of absurd"
 date: "2009-09-08T05:53:00.000-07:00"
 updated: "2009-09-08T06:02:00.949-07:00"
 collections: ["DesignPages"]
-themes: ["Design", "Edition 201"]
+themes: ["Design"]
 sourceUrl: "https://theguardianlifemagazine.blogspot.com/2009/09/just-before-theatre-of-absurd.html"
 importedFrom: guardianlife
 bloggerId: "tag:blogger.com,1999:blog-6799204901119924222.post-749715111049534676"

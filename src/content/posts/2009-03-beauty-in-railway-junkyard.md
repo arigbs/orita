@@ -3,7 +3,7 @@ title: "Beauty in Railway Junkyard"
 date: "2009-03-17T08:42:00.000-07:00"
 updated: "2009-03-17T09:00:19.329-07:00"
 collections: ["DesignPages"]
-themes: ["Design", "Edition 176"]
+themes: ["Design"]
 sourceUrl: "https://theguardianlifemagazine.blogspot.com/2009/03/beauty-in-railway-junkyard.html"
 importedFrom: guardianlife
 bloggerId: "tag:blogger.com,1999:blog-6799204901119924222.post-2371893960019134684"

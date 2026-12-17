@@ -8,7 +8,7 @@
 //   * exact title match
 //   * exact publication date match (string and instant)
 //   * collection DesignPages, sourceUrl = the exact Guardian Life article URL
-//   * labels/themes match
+//   * themes match the feed labels minus magazine edition labels (/^Edition\s+\d+/)
 //   * normalized plain-text body fidelity, token for token
 //   * image count, and existence of every locally stored image file
 import fs from 'node:fs/promises';
@@ -25,7 +25,7 @@ import rehypeRaw from 'rehype-raw';
 import rehypeKatex from 'rehype-katex';
 import { toHtml } from 'hast-util-to-html';
 import { entryToRecord, slugForEntry } from './import-blogger.mjs';
-import { ARTICLES, SOURCE, loadGuardianLifeEntries } from './import-guardianlife.mjs';
+import { ARTICLES, SOURCE, loadGuardianLifeEntries, themesFor } from './import-guardianlife.mjs';
 import { htmlToPlainText, tokens } from './lib/plaintext.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -83,7 +83,7 @@ async function main() {
     if (String(d) !== rec.published || new Date(d).getTime() !== new Date(rec.published).getTime()) problems.push('DATE mismatch: expected ' + rec.published + ' got ' + d);
     if (!Array.isArray(post.data.collections) || post.data.collections[0] !== SOURCE.collection) problems.push('COLLECTION mismatch');
     if (post.data.sourceUrl !== wanted || rec.sourceUrl !== wanted) problems.push('SOURCE URL mismatch');
-    if (JSON.stringify(post.data.themes || []) !== JSON.stringify(rec.labels)) problems.push('LABELS/THEMES mismatch');
+    if (JSON.stringify(post.data.themes || []) !== JSON.stringify(themesFor(rec.labels))) problems.push('LABELS/THEMES mismatch');
     const expected = tokens(htmlToPlainText(rec.html));
     const rendered = await renderMarkdown(post.body);
     const actual = tokens(htmlToPlainText(rendered));

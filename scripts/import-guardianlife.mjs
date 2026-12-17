@@ -39,6 +39,12 @@ export function yamlString(s) {
   return JSON.stringify(String(s));
 }
 
+// Magazine edition labels ("Edition 230", ...) are not kept as themes.
+export const EDITION_LABEL = /^Edition\s+\d+/;
+export function themesFor(labels) {
+  return labels.filter((l) => !EDITION_LABEL.test(l));
+}
+
 async function main() {
   const entries = await loadGuardianLifeEntries();
   const td = buildTurndown();
@@ -69,7 +75,7 @@ async function main() {
       'date: ' + yamlString(rec.published),
       rec.updated ? 'updated: ' + yamlString(rec.updated) : null,
       'collections: [' + yamlString(SOURCE.collection) + ']',
-      'themes: [' + rec.labels.map(yamlString).join(', ') + ']',
+      'themes: [' + themesFor(rec.labels).map(yamlString).join(', ') + ']',
       'sourceUrl: ' + yamlString(rec.sourceUrl),
       'importedFrom: guardianlife',
       'bloggerId: ' + yamlString(entry.id.$t),

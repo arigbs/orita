@@ -3,7 +3,7 @@ title: "Who gets  Terra Kulture’s nod for phase 2?"
 date: "2010-05-10T04:25:00.000-07:00"
 updated: "2010-05-10T04:28:21.165-07:00"
 collections: ["DesignPages"]
-themes: ["Design", "Edition 230"]
+themes: ["Design"]
 sourceUrl: "https://theguardianlifemagazine.blogspot.com/2010/05/who-gets-terra-kultures-nod-for-phase-2.html"
 importedFrom: guardianlife
 bloggerId: "tag:blogger.com,1999:blog-6799204901119924222.post-1497365556754304048"
