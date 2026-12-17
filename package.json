@@ -10,7 +10,8 @@
     "preview": "astro preview",
     "import:blogger": "node scripts/import-blogger.mjs",
     "verify:blogger": "node scripts/verify-blogger-import.mjs",
-    "verify:dist": "node scripts/verify-dist.mjs"
+    "verify:dist": "node scripts/verify-dist.mjs",
+    "export": "node scripts/export-archive.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.4.0",

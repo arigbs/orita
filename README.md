@@ -88,6 +88,23 @@ npm run verify:blogger   # compare every imported post with the live Blogger fee
 - The verifier renders each Markdown file with the same remark/rehype pipeline as the site and checks title, date, every word of body text, image count and local image files. Images that Blogger no longer serves are listed and shown on the site as an "image no longer available" note.
 - Re-running the importer replaces only files marked `importedFrom: blogger`; hand-written posts are never touched. Reports are written to `scripts/blogger-import-report.json` and `scripts/blogger-verify-report.json`.
 
+## Backing up & exporting
+
+Every post is plain Markdown and every image lives in `public/media/posts/`, so a `git clone` or **Code → Download ZIP** is always a complete backup. To export a **slice** as a self-contained ZIP:
+
+```bash
+npm run export                                              # the whole archive (drafts excluded) -> exports/
+npm run export -- --collection DesignPages                  # one collection: DesignPages | te-ki-ina-lo-gist | What if! | uncollected
+npm run export -- --theme Design                            # one #theme (case-insensitive)
+npm run export -- --from 2009 --to 2010                     # a date range (YYYY, YYYY-MM or YYYY-MM-DD, inclusive)
+npm run export -- --collection te-ki-ina-lo-gist --from 2020-01 --include-drafts
+npm run export -- --out ~/Desktop/orita.zip                 # custom output path
+```
+
+Each ZIP contains `posts/` (the exact Markdown/MDX sources), `media/posts/` (the local images and media those posts use), `manifest.json` (export time, filters, counts and per-post metadata) and a short `README.txt`. The script uses only Node built-ins for the ZIP, so it works on Windows, macOS and Linux. `exports/` is git-ignored.
+
+**One click on GitHub:** open **Actions → Export Oríta backup → Run workflow**, choose the collection and any optional theme, date range or drafts, then download the ZIP from the **Artifacts** section of the finished run (kept for 14 days).
+
 ## Project layout
 
 ```
@@ -95,6 +112,6 @@ src/config.ts               site, links, collections, Giscus
 src/content/posts/          Markdown / MDX posts
 src/pages/                  home, posts, collections, themes, about, search, RSS, PNG cards
 src/lib/cards.ts            satori + resvg Editorial Broadsheet share cards
-scripts/                    Blogger importer + verifier
+scripts/                    Blogger importer + verifier, backup export
 public/media/posts/<slug>/  post images
 ```

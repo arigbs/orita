@@ -1,0 +1,72 @@
+name: Export Oríta backup
+
+on:
+  workflow_dispatch:
+    inputs:
+      collection:
+        description: Collection to export
+        type: choice
+        options:
+          - all
+          - DesignPages
+          - te-ki-ina-lo-gist
+          - What if!
+          - uncollected
+        default: all
+      theme:
+        description: 'Optional #theme filter, e.g. Design'
+        type: string
+        required: false
+        default: ''
+      from:
+        description: Optional start date (YYYY, YYYY-MM, or YYYY-MM-DD)
+        type: string
+        required: false
+        default: ''
+      to:
+        description: Optional end date (YYYY, YYYY-MM, or YYYY-MM-DD)
+        type: string
+        required: false
+        default: ''
+      include_drafts:
+        description: Include draft posts
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      # Inputs are passed through env vars (never interpolated into the shell) so they are treated as plain text.
+      - name: Build backup ZIP
+        id: export
+        env:
+          IN_COLLECTION: ${{ inputs.collection }}
+          IN_THEME: ${{ inputs.theme }}
+          IN_FROM: ${{ inputs.from }}
+          IN_TO: ${{ inputs.to }}
+          IN_DRAFTS: ${{ inputs.include_drafts }}
+        run: |
+          args=(--collection "${IN_COLLECTION:-all}")
+          [ -n "$IN_THEME" ] && args+=(--theme "$IN_THEME")
+          [ -n "$IN_FROM" ] && args+=(--from "$IN_FROM")
+          [ -n "$IN_TO" ] && args+=(--to "$IN_TO")
+          [ "$IN_DRAFTS" = "true" ] && args+=(--include-drafts)
+          node scripts/export-archive.mjs "${args[@]}"
+          ls -la exports
+      - name: Upload backup ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.export.outputs.name }}
+          path: exports/*.zip
+          retention-days: 14
+          if-no-files-found: error
