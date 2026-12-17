@@ -1,0 +1,29 @@
+---
+import { GISCUS } from '../config';
+interface Props { enabled?: boolean }
+const { enabled = true } = Astro.props;
+const ready = enabled && GISCUS.repo && GISCUS.repoId && GISCUS.categoryId;
+---
+{ready && (
+  <section class="comments" aria-label="Comments">
+    <p class="mono share-h">Conversation</p>
+    <script
+      is:inline
+      src="https://giscus.app/client.js"
+      data-repo={GISCUS.repo}
+      data-repo-id={GISCUS.repoId}
+      data-category={GISCUS.category}
+      data-category-id={GISCUS.categoryId}
+      data-mapping={GISCUS.mapping}
+      data-strict="1"
+      data-reactions-enabled={GISCUS.reactionsEnabled}
+      data-emit-metadata="0"
+      data-input-position={GISCUS.inputPosition}
+      data-theme={GISCUS.theme}
+      data-lang={GISCUS.lang}
+      data-loading="lazy"
+      crossorigin="anonymous"
+      async
+    ></script>
+  </section>
+)}

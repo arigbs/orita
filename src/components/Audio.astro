@@ -1,0 +1,11 @@
+---
+// Styled HTML5 audio: <Audio src="/media/posts/slug/voice.mp3" caption="…" />
+import { url } from '../config';
+interface Props { src: string; caption?: string; type?: string }
+const { src, caption, type = 'audio/mpeg' } = Astro.props;
+const r = src.startsWith('/') ? url(src) : src;
+---
+<figure class="media media-audio">
+  <audio controls preload="metadata"><source src={r} type={type} /></audio>
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>

@@ -1,0 +1,90 @@
+{
+  "posts": 53,
+  "pass": 53,
+  "fail": 0,
+  "imagesExpected": 91,
+  "imagesLocal": 74,
+  "imagesBrokenUpstream": [
+    {
+      "post": "2017-10-this-makes-you-recall-couple-of-veteran.md",
+      "url": "http://i.dailymail.co.uk/i/pix/2014/10/09/1412868065338_Image_galleryImage_Mandatory_Credit_Photo_by.JPG"
+    },
+    {
+      "post": "2012-09-artspace-roundup-4-virtual-reality.md",
+      "url": "http://www.designpages.biz/324695_10151229457048478_2019692853_o.jpg"
+    },
+    {
+      "post": "2006-05-earth-in-city.md",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/29oct%2705%20030.jpg"
+    },
+    {
+      "post": "2006-05-invisibility-remains-their-claim-to.md",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/Aart%20of%20life.jpg"
+    },
+    {
+      "post": "2006-05-invisibility-remains-their-claim-to.md",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/MTN.jpg"
+    },
+    {
+      "post": "2006-03-why-we-must-push-design-in-nigeria.md",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/with%20tom.0.jpg"
+    },
+    {
+      "post": "2006-03-why-we-must-push-design-in-nigeria.md",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/image%204.jpg"
+    },
+    {
+      "post": "2006-03-why-we-must-push-design-in-nigeria.md",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/3b.jpg"
+    },
+    {
+      "post": "2006-03-why-we-must-push-design-in-nigeria.md",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/image%203.jpg"
+    },
+    {
+      "post": "2006-03-shrine-architecture-meets-science.md",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/adunni%20pixes6.jpg"
+    },
+    {
+      "post": "2006-03-shrine-architecture-meets-science.md",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/adunni%20pixes5.0.jpg"
+    },
+    {
+      "post": "2006-03-shrine-architecture-meets-science.md",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/adunni%20pixes2.jpg"
+    },
+    {
+      "post": "2006-03-shrine-architecture-meets-science.md",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/adunni%20%20pixes1.jpg"
+    },
+    {
+      "post": "2006-03-differentiate-or-die.md",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/29oct%2705%20007.jpg"
+    },
+    {
+      "post": "2006-03-differentiate-or-die.md",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/29oct%2705%20004.jpg"
+    },
+    {
+      "post": "2006-03-whats-your-favourite-building.md",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/CEEDI%20PLAZA%201.0.jpg"
+    },
+    {
+      "post": "2017-10-volkswagen-embraces-extensive-digital.md",
+      "url": "https://static.dezeen.com/uploads/2017/01/id-buzz-volkswagen-camper-van-electric-vehicles-technology-_dezeen_hero-1704x959.jpg"
+    }
+  ],
+  "perSource": {
+    "DesignPages": {
+      "feed": 49,
+      "imported": 49,
+      "pass": 49
+    },
+    "te-ki-ina-lo-gist": {
+      "feed": 4,
+      "imported": 4,
+      "pass": 4
+    }
+  },
+  "failures": []
+}

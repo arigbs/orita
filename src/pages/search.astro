@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../config';
+const bundle = url('/pagefind/');
+const base = url('/');
+const pagefindCss = bundle + 'pagefind-ui.css';
+const pagefindJs = bundle + 'pagefind-ui.js';
+---
+<Base title="Search" description="Search every post on Oríta.">
+  <Fragment slot="head">
+    <link href={pagefindCss} rel="stylesheet" />
+    <script is:inline src={bundle + 'pagefind-ui.js'}></script>
+  </Fragment>
+  <div class="wrap search-page">
+    <header class="shelf-head">
+      <p class="mono shelf-kicker">Search</p>
+      <h1 class="shelf-title">Find a thread</h1>
+      <p class="shelf-intro">Search titles and full text across every collection. The index is built with the site and runs entirely in your browser.</p>
+    </header>
+    <div id="search"></div>
+    <noscript><p class="empty">Search needs JavaScript. Browse the <a href={url('/themes/')}>#themes</a> index instead.</p></noscript>
+  </div>
+  <script is:inline define:vars={{ base }}>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (typeof PagefindUI === 'undefined') {
+        document.getElementById('search').innerHTML = '<p class="empty">The search index is created by <code>npm run build</code>; it is not available in dev mode.</p>';
+        return;
+      }
+      new PagefindUI({ element: '#search', baseUrl: base, showSubResults: true, showImages: false, resetStyles: false, translations: { placeholder: 'Search Oríta' } });
+    });
+  </script>
+</Base>

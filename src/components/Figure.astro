@@ -1,0 +1,11 @@
+---
+// <Figure src="/media/posts/slug/photo.jpg" alt="…" caption="…" />
+import { url } from '../config';
+interface Props { src: string; alt: string; caption?: string; wide?: boolean }
+const { src, alt, caption, wide } = Astro.props;
+const resolved = src.startsWith('/') ? url(src) : src;
+---
+<figure class:list={[{ wide }]}>
+  <img src={resolved} alt={alt} loading="lazy" decoding="async" data-zoomable />
+  {(caption || Astro.slots.has('default')) && <figcaption>{caption}<slot /></figcaption>}
+</figure>

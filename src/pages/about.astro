@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, COLLECTIONS, url } from '../config';
+---
+<Base title="About & colophon" description={'About ' + SITE.title + ': ' + SITE.meaning + '.'}>
+  <article class="wrap article">
+    <header class="article-head">
+      <p class="article-kicker mono">About · Colophon</p>
+      <h1 class="article-title">Oríta — a crossroads, a meeting point</h1>
+      <p class="article-deck">In Yoruba, <em>oríta</em> is the crossroads: the place where paths meet, where travellers pause, exchange news and choose a direction. This site is that place for the writing of {SITE.author}.</p>
+    </header>
+    <div class="prose">
+      <h2>Three collections, and the roads between them</h2>
+      <p>Oríta gathers several streams of work into one publication. Each collection is a shelf with its own colour, introduction and RSS feed:</p>
+      <ul class="about-collections">
+        {COLLECTIONS.map((c) => (
+          <li style={'--cue:' + c.color}><a href={url('/collections/' + c.slug + '/')}><strong>{c.name}</strong></a> — {c.intro}</li>
+        ))}
+      </ul>
+      <p>Not everything belongs on a shelf. <strong>Uncollected musings</strong> — occasional notes that sit outside any collection — appear in the main stream with just their date and <code>#themes</code>. The <a href={url('/themes/')}>#themes</a> index is the cross-cutting map: it connects posts across every collection and every musing.</p>
+      <h2>The archive</h2>
+      <p>The DesignPages and te-ki-ina-lo-gist archives were imported from their original Blogger homes with a deterministic converter — no rewriting, no paraphrasing. Every imported post keeps its original title and publication date, links back to its source, and was checked word for word against the original feed. Images were copied locally where the originals still exist; where Blogger no longer serves an image, the post says so plainly.</p>
+      <h2>Portable by design</h2>
+      <p>Oríta is a static site: plain Markdown files in a Git repository, built with <a href="https://astro.build">Astro</a> into HTML that any web host can serve. Search runs entirely in the browser through <a href="https://pagefind.app">Pagefind</a>. Sharing uses plain links — no API keys, no tracking scripts — and every post gets an editorial share card generated at build time. Moving to another host or a custom domain is a one-file change.</p>
+      <h2>Elsewhere</h2>
+      <ul>
+        <li><a href={SITE.links.metapunkt.href}>{SITE.links.metapunkt.label}</a> — metapunkt.org</li>
+        <li><a href={SITE.links.dadaUniverse.href}>{SITE.links.dadaUniverse.label}</a></li>
+        <li><a href={url('/rss.xml')}>Subscribe via RSS</a></li>
+      </ul>
+      <h2>Colophon</h2>
+      <p>Set in Newsreader (headlines), Source Serif 4 (text), Inter (interface) and IBM Plex Mono (metadata) — typefaces chosen for full support of Yoruba diacritics such as í, ọ, ẹ and ṣ. Printed on Archival Paper <code>#F5F1E8</code> in Carbon Ink <code>#1A1917</code>, with Laterite, Deep Teal and Raw Umber marking the collections.</p>
+    </div>
+  </article>
+</Base>

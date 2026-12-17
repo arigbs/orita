@@ -1,0 +1,29 @@
+---
+import { SITE, COLLECTIONS, url } from '../config';
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-mark">{SITE.title}</p>
+      <p class="footer-meaning">{SITE.meaning}. {SITE.tagline}.</p>
+    </div>
+    <div>
+      <p class="mono footer-h">Collections</p>
+      <ul>
+        {COLLECTIONS.map((c) => <li><a href={url('/collections/' + c.slug + '/')} style={'--cue:' + c.color} class="has-cue">{c.name}</a></li>)}
+        <li><a href={url('/themes/')}>#themes</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono footer-h">Elsewhere</p>
+      <ul>
+        <li><a href={SITE.links.metapunkt.href}>{SITE.links.metapunkt.label}</a></li>
+        <li><a href={SITE.links.dadaUniverse.href}>{SITE.links.dadaUniverse.label}</a></li>
+        <li><a href={url('/rss.xml')}>RSS feed</a></li>
+        <li><a href={SITE.links.source.href}>{SITE.links.source.label}</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base mono">© {year} {SITE.author} · Static, portable, no trackers · <a href={url('/about/')}>Colophon</a></div>
+</footer>

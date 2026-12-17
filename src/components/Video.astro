@@ -1,0 +1,13 @@
+---
+// Styled HTML5 video: <Video src="/media/posts/slug/clip.mp4" poster="/media/…/poster.jpg" caption="…" />
+import { url } from '../config';
+interface Props { src: string; poster?: string; caption?: string; type?: string }
+const { src, poster, caption, type = 'video/mp4' } = Astro.props;
+const r = (s?: string) => (s && s.startsWith('/') ? url(s) : s);
+---
+<figure class="media">
+  <video controls preload="metadata" poster={r(poster)} playsinline>
+    <source src={r(src)} type={type} />
+  </video>
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>

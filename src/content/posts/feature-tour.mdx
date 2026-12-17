@@ -1,0 +1,46 @@
+---
+title: "Feature tour: media, code and math on Oríta"
+date: 2026-12-17
+summary: "A draft that exercises every authoring feature. Drafts never reach the production site, RSS, search or share cards."
+themes: ["authoring", "Oríta"]
+draft: true
+comments: false
+---
+import YouTube from '../../components/YouTube.astro';
+import Figure from '../../components/Figure.astro';
+import Gallery from '../../components/Gallery.astro';
+import Video from '../../components/Video.astro';
+import Audio from '../../components/Audio.astro';
+
+This draft is visible only with `npm run dev`. Yoruba diacritics render everywhere: Oríta, ọjà, ẹ̀kọ́, ṣé.
+
+## Images
+
+<Figure src="/media/posts/2020-07-christopher-alexanders-pattern-language/01-ca8f7eac.png" alt="Homemaker interface" caption="A captioned figure. Click to zoom." />
+
+<Gallery cols={2}>
+  <Figure src="/media/posts/2020-07-christopher-alexanders-pattern-language/01-ca8f7eac.png" alt="One" />
+  <Figure src="/media/posts/2020-07-christopher-alexanders-pattern-language/02-73360a9c.png" alt="Two" />
+</Gallery>
+
+## Embeds
+
+<YouTube id="aqz-KE-bpKQ" title="Big Buck Bunny" />
+
+{/* <Video src="/media/posts/your-slug/clip.mp4" caption="An HTML5 video" /> */}
+{/* <Audio src="/media/posts/your-slug/voice.mp3" caption="An audio note" /> */}
+
+## Code
+
+```js
+const crossroads = ['DesignPages', 'te-ki-ina-lo-gist', 'What if!'];
+console.log(crossroads.join(' × '));
+```
+
+## Math
+
+Inline $E = mc^2$, and a display equation:
+
+$$
+int_0^infty e^{-x^2},dx = rac{sqrt{pi}}{2}
+$$

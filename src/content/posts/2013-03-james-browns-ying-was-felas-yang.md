@@ -1,0 +1,19 @@
+---
+title: "James Brown's Ying was Fela's Yang"
+date: "2013-03-04T02:20:00.000+01:00"
+updated: "2013-03-04T02:20:50.593+01:00"
+collections: ["DesignPages"]
+themes: []
+sourceUrl: "https://designpages.blogspot.com/2013/03/james-browns-ying-was-felas-yang.html"
+importedFrom: blogger
+bloggerId: "tag:blogger.com,1999:blog-23639920.post-1445795022842386793"
+---
+by Ayodele Arigbabu.
+
+> This post will make reference to the book African Fractals by Ron Eglash, a book I read at the same time as I read Carlos Moore's Fela: This Bitch of a life. I found that combination uncanny for how Eglash's work seemed to post humously add scientific credence to Fela's hoarse call for an African renaissance. Then I stumbled upon this in African Fractals: "Paul Gilroy makes explicit use of fractals in his portrait of the diversity and dynamism with which both traditional African and the African diaspora have organized their cross-cultural flows. The recursive construction of his Black Atlantic can be seen, for example, in this quote from James Brown on a visit to hear Fela Kuti﻿ in Nigeria:
+
+> "\[B\]y this time he was developing Afro-beat out of African music and funk. His band had a strong rhythm: I think Clyde picked up on it in his drumming, and Bootsy dug it too. Some of the ideas my band was getting from that band had come from me in the first place, but that was okay with me. It made the music that much stronger."
+
+<br>I find the quote by James Brown on Fela interesting. It illustrates the sort of philosophy that makes martial artists, even masters, set up dojos to teach, in fact teaching lower ranks is a tradition most students pick up once they start to gain some proficiency because it is well understood that the best way to learn is to teach. Little wonder many  dojo's bear the ying and yang image on their uniforms or flags, giving physical illustration to the recursive nature of the art. Little wonder martial arts demonstrations display such high levels of kinaesthetic beauty.<br><br>It's interesting to find this connection. In African Fractals, Eglash referred to the idea of recursion, feedback loops and how an entity can be fed back into a system it came out of, to create a new(and perhaps more explosive) variety of the same entity again and again...(or something like that). The emphasis being that this sort of fractal dimensioning was native (not borrowed or learnt from elsewhere) to Africa and widespread in many contexts, from religion to aesthetics and architecture.<br><br>Without recourse to his book, about eleven years ago, I had stared hard at Suzanne Wenger's works in Oshogbo and read Duro Ladipo's plays and day dreamed about generating genuine architecture from a feedback loop that takes cultural production as a starting point in my Master's Thesis (for which I did much more reading on Oshogbo and the Mbari Movement than I did actual designing ....http://designpages.blogspot.com/2006/03/shrine-architecture-meets-science.html). I had read excerpts from a book on Chaos Theory and I was making this tenuous connection between this far out 'new fangled' scientific theory and deeply rooted cultural production of the 60s. I went as far as inserting a scene in the first play I would write a few months later, a remaking of the Legend of Moremi, where a Babalawo divined from a laptop and depended on an internet link to communicate with the gods. I was only freaking kidding, stretching the idea that Ifa divination runs on a binary system much akin to that from which the computer emerged.....only to years later read about Ifa divination apps designed for the iPad for the modern Babalawo and then to stumble upon Ron Eglash's Ted Talk on African Fractals.....<br>http://www.ted.com/talks/ron_eglash_on_african_fractals.html) and then, purchase the book.....and.....it would be interesting to see where this particular feedback loop is headed!<br>
+
+www.designpages.biz

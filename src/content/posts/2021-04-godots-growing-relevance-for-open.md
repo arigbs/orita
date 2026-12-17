@@ -1,0 +1,35 @@
+---
+title: "Godot's growing relevance for open source tooling and future potential for the AEC industry."
+date: "2021-04-18T01:29:00.000-07:00"
+updated: "2021-04-18T01:29:26.792-07:00"
+collections: ["te-ki-ina-lo-gist"]
+themes: []
+sourceUrl: "https://te-ki-ina-lo-gist.blogspot.com/2021/04/godots-growing-relevance-for-open.html"
+importedFrom: blogger
+bloggerId: "tag:blogger.com,1999:blog-1092464278720742275.post-4390726742866857408"
+---
+[Godot](https://godotengine.org/), the open source game engine is slowly growing to become one of the favourite game engines out there, coming closely on the heels of Unreal Engine and Unity, and it's popularity is not just with independent game developers, if a [recent job posting by Tesla](https://www.tesla.com/careers/search/job/software-engineerenergymobilewebui-72387) requiring skills in Godot is anything to go by.
+
+<figure data-figure="1"><img height="290" src="/media/posts/2021-04-godots-growing-relevance-for-open/01-e1fafb2e.png" width="640" data-source-url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyQOK2xzmAJ3cky5iPd6xlFw3rVpeM_6KlevbqOami8RzpHPcQXCTz-Js3B5w-zvzhBG7UO11Ibp4Ns_0pNMb6V1txFt7nRrdyKRW5IMKHf78CojkG-Pnr0KETeuZDTzKiLoyV23KuwsY/s2547/vr2.PNG"><figcaption>Architectural Visualization of a scene in Godot</figcaption></figure>
+
+Godot's rise may be attributed not just to it being free (as in free beer) and libre (as in free to modify the source code and do what you will with it), but also to it being built from the ground up with the indie developer community in mind. The Godot workflow is simple and largely uncluttered and the engine itself is modifiable and extensible in different ways, thanks to a succinct and fairly well documented API, a flexible UI system, an enthusiastic and community driven pool of plugin developers contributing extensions to the engine, decent options for scripting languages and cross platform publishing, and a tiny file size for the engine. Part of Godot's claim to fame is the fact that Godot is built with Godot. The game engine's versatility has seen it being used for many non game applications, ranging from [Heavy Paint](https://www.heavypaint.app/) - a digital  painting application to [Godello](https://github.com/alfredbaudisch/Godello) - a Trello inspired project management tool / kanban board.
+
+<figure data-figure="1"><img height="372" src="/media/posts/2021-04-godots-growing-relevance-for-open/02-f73d01ad.gif" width="640" data-source-url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipPv6oXiLE7j1mk7vzt5HWcI_F4LmVAdNxKvS1goVx5dmIwS_AwbQefhck34Y5HCCBlQM18IhHr2VBiXmokiiQ-4KMF7_IcBWUwhP7Tuu-iO4mmjEIu0kVmmkyIMoJJyxe5oScIoSH1qU/s1017/godello-drag-and-drop-example.gif"><figcaption>Godello demo, via the GitHub repo</figcaption></figure>
+
+The Social VR space and the AEC (Architecture, Engineering & Construction) industry are two strategic (and potentially connected) spheres where Godot currently has limited traction. Yes Godot does have functional XR (Extended Reality, meaning Virtual Reality, Augmented Reality, Mixed Reality and other layers thereof) implementation and is clearly devoting some attention to extending this with the hiring of [BastiaanOlij](https://twitter.com/mux213/status/1355026951363170305) who had been independently creating XR tooling for the engine, to do it full time, and there have been some attempts at using [Godot for architectural visualization](https://www.youtube.com/watch?v=amjKy4e798Y), hampered to a large extent by the current limits to the engine's graphics rendering quality, Godot is not yet a major player in those spaces.
+
+There are indicators however of Godot's potential for authoring useful productivity tools in VR, and for the AEC industry. 
+
+[Simula](https://github.com/SimulaVR/Simula) - a VR window manager for Linux that runs on Godot and "takes less than 1 minute to install" and [V-Sekai](https://v-sekai.org/about) - described as: "the first fully-open source social VR platform running on the Godot Engine... designed as a living virtual space where you can meet people and interact in a virtual space, while leveraging the fast-growing Godot game engine to let users create any content they want and have it be immediately accessible and shareable to a growing community." Posts from the [V-Sekai Twitter account](https://twitter.com/VSekaiOfficial) illustrate how closely the platform is trying to track industry leader [VRChat](https://hello.vrchat.com/)'s immense popularity for creating and sharing avatars and custom worlds built by its members.
+
+<figure data-figure="1"><img height="322" src="/media/posts/2021-04-godots-growing-relevance-for-open/03-5643849e.png" width="640" data-source-url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjONUn22w0x7Ynb4Az745TJX_0Wz0PRXpdYGOLOZOBNAfChkgDZsjckQJWjJESTnejDzYMIFVTNCEv52noBzhXvF2d1aOLJOkYoxif7Rw59Eq-Om_-pMKOmZQfSOH26HFXEt20vNQqd72M/s2048/simula.PNG"><figcaption>Screenshot from Simula demo video</figcaption></figure>
+
+These two open source projects illustrate Godot's potential in the VR space eloquently for both productivity tools and Social VR. An exploratory thread on the [OSArch community forum](https://community.osarch.org/discussion/195/anyone-building-anything-with-godot) also examines the open source game engine's potential for creating collaborative tools to aid the BIM (Building Information Modelling) workflow with [early success](https://community.osarch.org/discussion/comment/6890/#Comment_6890) being recorded in parsing [IFC](https://en.wikipedia.org/wiki/Industry_Foundation_Classes) information through Godot, via the [XBim Toolkit](https://docs.xbim.net/). 
+
+These dots that connect Godot's viability in providing productivity tools to the AEC industry through the abilities it already demonstrates for XR support and for the creation of non game / "serious" applications; and the yet to be validated potential for handling IFC information and other BIM workflows are important, due to the urgent need to have fully open source, cutting edge alternatives that (perhaps in combination with the open source 3d authoring tool Blender) combine the powerful solutions in immersive architectural visualization and BIM workflow management, already being offered by proprietary tools like [Enscape](https://enscape3d.com/), [Twin Motion](https://www.unrealengine.com/en-US/twinmotion) and [Tridify](https://www.tridify.com/). 
+
+The aforementioned limitations to Godot's graphic rendering output remains a significant hurdle to cross on the path to this holy grail, however, with never ending development, and the much anticipated Godot 4.0 release which has already teased a port to a [Vulkan Renderer](https://www.youtube.com/watch?v=UEx7wBFeSTY) and [SDFGI Global Illumination](https://www.youtube.com/watch?v=QFKPrDv-Ue8), all of which translate to better graphics; the wait for Godot, on the quest for truly open, free and interoperable content authoring and collaboration in the AEC industry, while truly never ending, is bound to be peppered with memorable pit stops.
+
+**\-Ayodele Arigbabu.**
+
+18th April 2021

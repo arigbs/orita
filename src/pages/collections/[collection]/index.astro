@@ -1,0 +1,26 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PostItem from '../../../components/PostItem.astro';
+import { getCollectionPosts } from '../../../lib/posts';
+import { COLLECTIONS, SITE, url, type CollectionMeta } from '../../../config';
+
+export async function getStaticPaths() {
+  return COLLECTIONS.map((c) => ({ params: { collection: c.slug }, props: { meta: c } }));
+}
+interface Props { meta: CollectionMeta }
+const { meta } = Astro.props;
+const posts = await getCollectionPosts(meta.name);
+---
+<Base title={meta.name} description={meta.intro} accent={meta.color} rss={{ title: SITE.title + ' — ' + meta.name, href: '/collections/' + meta.slug + '/rss.xml' }}>
+  <div class="wrap">
+    <header class="shelf-head" style={'--cue:' + meta.color}>
+      <p class="mono shelf-kicker">Collection · {meta.kicker}</p>
+      <h1 class="shelf-title">{meta.name}</h1>
+      <p class="shelf-intro">{meta.intro}</p>
+      <p class="mono shelf-meta">{posts.length} {posts.length === 1 ? 'post' : 'posts'} · <a href={url('/collections/' + meta.slug + '/rss.xml')}>RSS</a></p>
+    </header>
+    <div class="stream stream-shelf">
+      {posts.length ? posts.map((p) => <PostItem post={p} showCollection={false} />) : <p class="empty">The first pieces for {meta.name} are still on the drawing board. Subscribe to the <a href={url('/collections/' + meta.slug + '/rss.xml')}>RSS feed</a> to catch them.</p>}
+    </div>
+  </div>
+</Base>

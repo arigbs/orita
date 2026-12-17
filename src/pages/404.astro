@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../config';
+---
+<Base title="Not found" noindex>
+  <div class="wrap shelf-head">
+    <p class="mono shelf-kicker">404</p>
+    <h1 class="shelf-title">A road that leads nowhere</h1>
+    <p class="shelf-intro">This page isn't here. Head back to the <a href={url('/')}>crossroads</a> or try <a href={url('/search/')}>search</a>.</p>
+  </div>
+</Base>

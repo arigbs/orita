@@ -1,0 +1,48 @@
+{
+  "name": "orita",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Oríta — a portable static publishing platform by Ayodele Arigbabu",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist",
+    "preview": "astro preview",
+    "import:blogger": "node scripts/import-blogger.mjs",
+    "verify:blogger": "node scripts/verify-blogger-import.mjs",
+    "verify:dist": "node scripts/verify-dist.mjs"
+  },
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/newsreader": "^5.3.1",
+    "@fontsource/source-serif-4": "^5.3.2",
+    "@resvg/resvg-js": "^2.6.2",
+    "astro": "^7.5.2",
+    "katex": "^0.19.1",
+    "rehype-katex": "^7.0.1",
+    "remark-math": "^6.0.0",
+    "satori": "^0.66.1",
+    "unist-util-visit": "^5.2.0"
+  },
+  "devDependencies": {
+    "cheerio": "^1.2.0",
+    "hast-util-to-html": "^9.0.7",
+    "pagefind": "^1.6.0",
+    "rehype-raw": "^7.0.0",
+    "remark-gfm": "^4.0.1",
+    "remark-parse": "^11.0.0",
+    "remark-rehype": "^11.1.2",
+    "turndown": "^7.2.5",
+    "turndown-plugin-gfm": "^1.0.2",
+    "unified": "^11.0.5",
+    "yaml": "^2.9.1"
+  }
+}

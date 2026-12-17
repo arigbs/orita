@@ -1,0 +1,68 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import ShareBar from '../../components/ShareBar.astro';
+import Giscus from '../../components/Giscus.astro';
+import { getPosts, primaryCollection, postPath, excerpt, formatDate, themePath, readingMinutes, type Post } from '../../lib/posts';
+import { SITE, url, absoluteUrl, collectionByName } from '../../config';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post, i) => ({
+    params: { slug: post.id },
+    props: { post, newer: posts[i - 1] ?? null, older: posts[i + 1] ?? null },
+  }));
+}
+interface Props { post: Post; newer: Post | null; older: Post | null }
+const { post, newer, older } = Astro.props;
+const { Content } = await render(post);
+const coll = primaryCollection(post);
+const colls = (post.data.collections ?? []).map((c) => collectionByName(c)!).filter(Boolean);
+const pageUrl = absoluteUrl(postPath(post));
+const desc = excerpt(post, 200);
+const hero = post.data.heroImage ? (post.data.heroImage.startsWith('/') ? url(post.data.heroImage) : post.data.heroImage) : null;
+const archiveName = post.data.importedFrom === 'blogger' && coll ? coll.name + ' on Blogger' : 'its original home';
+---
+<Base title={post.data.title || 'Untitled'} description={desc} image={'/cards/og/' + post.id + '.png'} type="article" published={post.data.date} modified={post.data.updated} accent={coll?.color} rss={coll ? { title: SITE.title + ' — ' + coll.name, href: '/collections/' + coll.slug + '/rss.xml' } : undefined}>
+  <article class="wrap article" data-pagefind-body style={coll ? '--cue:' + coll.color : undefined}>
+    <header class="article-head">
+      <p class="article-kicker mono">
+        {colls.map((c) => <a href={url('/collections/' + c.slug + '/')} style={'--cue:' + c.color} class="kicker">{c.name}</a>)}
+        <time datetime={post.data.date.toISOString()} data-pagefind-meta="date">{formatDate(post.data.date)}</time>
+      </p>
+      <h1 class="article-title" data-pagefind-meta="title">{post.data.title || 'Untitled'}</h1>
+      {post.data.summary && <p class="article-deck">{post.data.summary}</p>}
+      <p class="article-byline mono">
+        By {SITE.author} · {readingMinutes(post)} min read
+        {post.data.updated && post.data.updated.getTime() - post.data.date.getTime() > 86400000 && <> · Updated {formatDate(post.data.updated)}</>}
+      </p>
+      {(post.data.themes ?? []).length > 0 && (
+        <ul class="themes mono" aria-label="Themes">
+          {post.data.themes!.map((t) => <li><a href={url(themePath(t))}>#{t}</a></li>)}
+        </ul>
+      )}
+    </header>
+    {hero && (
+      <figure class="hero">
+        <img src={hero} alt={post.data.heroCaption ?? ''} data-zoomable />
+        {post.data.heroCaption && <figcaption>{post.data.heroCaption}</figcaption>}
+      </figure>
+    )}
+    <div class="prose">
+      <Content />
+    </div>
+    {post.data.sourceUrl && (
+      <p class="archive-note mono" data-pagefind-ignore>
+        Archived from {archiveName}. Originally published at <a href={post.data.sourceUrl}>{post.data.sourceUrl.replace(/^https?:\/\//, '')}</a>.
+      </p>
+    )}
+    <div data-pagefind-ignore>
+      <ShareBar title={post.data.title || SITE.title} pageUrl={pageUrl} cardHref={url('/cards/instagram/' + post.id + '.png')} cardName={'orita-' + post.id + '.png'} />
+      <nav class="prevnext" aria-label="More posts">
+        {older ? <a class="prev" href={url(postPath(older))}><span class="mono">← Older</span><span class="pn-title">{older.data.title || 'Untitled'}</span></a> : <span />}
+        {newer ? <a class="next" href={url(postPath(newer))}><span class="mono">Newer →</span><span class="pn-title">{newer.data.title || 'Untitled'}</span></a> : <span />}
+      </nav>
+      <Giscus enabled={post.data.comments} />
+    </div>
+  </article>
+</Base>

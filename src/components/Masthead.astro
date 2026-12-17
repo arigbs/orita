@@ -1,0 +1,41 @@
+---
+import { SITE, COLLECTIONS, url } from '../config';
+interface Props { current: string }
+const { current } = Astro.props;
+const items = [
+  { label: 'All', href: '/' },
+  ...COLLECTIONS.map((c) => ({ label: c.name, href: '/collections/' + c.slug + '/', color: c.color })),
+  { label: 'Themes', href: '/themes/' },
+  { label: 'About', href: '/about/' },
+];
+const isActive = (href: string) => {
+  const full = url(href);
+  return href === '/' ? current === full || current === url('') : current.startsWith(full);
+};
+const today = new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: SITE.timeZone });
+---
+<header class="masthead">
+  <div class="masthead-strip wrap">
+    <span class="mono">{SITE.meaning}</span>
+    <span class="mono masthead-date">Edition of {today}</span>
+  </div>
+  <div class="masthead-title wrap">
+    <a href={url('/')} class="wordmark" aria-label={SITE.title + ' — home'}>{SITE.title}</a>
+    <p class="masthead-tagline">{SITE.tagline} · <span>by {SITE.author}</span></p>
+  </div>
+  <nav class="masthead-nav wrap" aria-label="Primary">
+    <ul>
+      {items.map((it) => (
+        <li>
+          <a href={url(it.href)} aria-current={isActive(it.href) ? 'page' : undefined} style={it.color ? '--cue:' + it.color : undefined} class={it.color ? 'has-cue' : undefined}>{it.label}</a>
+        </li>
+      ))}
+      <li class="nav-search">
+        <a href={url('/search/')} aria-current={isActive('/search/') ? 'page' : undefined}>
+          <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+          Search
+        </a>
+      </li>
+    </ul>
+  </nav>
+</header>

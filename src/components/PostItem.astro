@@ -1,0 +1,21 @@
+---
+import { url } from '../config';
+import { type Post, primaryCollection, postPath, excerpt, formatDate, themePath } from '../lib/posts';
+interface Props { post: Post; lead?: boolean; showCollection?: boolean }
+const { post, lead = false, showCollection = true } = Astro.props;
+const coll = primaryCollection(post);
+const themes = post.data.themes ?? [];
+---
+<article class:list={['post-item', { lead, uncollected: !coll }]} style={coll ? '--cue:' + coll.color : undefined}>
+  <div class="post-item-meta mono">
+    {showCollection && coll && <a class="kicker" href={url('/collections/' + coll.slug + '/')}>{coll.name}</a>}
+    <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date)}</time>
+  </div>
+  <h2 class="post-item-title"><a href={url(postPath(post))}>{post.data.title || 'Untitled'}</a></h2>
+  <p class="post-item-excerpt">{excerpt(post, lead ? 360 : 220)}</p>
+  {themes.length > 0 && (
+    <ul class="themes mono" aria-label="Themes">
+      {themes.map((t) => <li><a href={url(themePath(t))}>#{t}</a></li>)}
+    </ul>
+  )}
+</article>

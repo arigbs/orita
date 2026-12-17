@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import PostItem from '../components/PostItem.astro';
+import { getPosts, COLLECTIONS, getCollectionPosts } from '../lib/posts';
+import { url } from '../config';
+const posts = await getPosts();
+const [lead, ...rest] = posts;
+const counts = await Promise.all(COLLECTIONS.map(async (c) => ({ ...c, n: (await getCollectionPosts(c.name)).length })));
+---
+<Base>
+  <div class="wrap">
+    <section class="shelf-strip" aria-label="Collections">
+      {counts.map((c) => (
+        <a class="shelf-chip" href={url('/collections/' + c.slug + '/')} style={'--cue:' + c.color}>
+          <span class="shelf-chip-name">{c.name}</span>
+          <span class="mono shelf-chip-meta">{c.kicker} · {c.n} {c.n === 1 ? 'post' : 'posts'}</span>
+        </a>
+      ))}
+    </section>
+    {lead ? (
+      <div class="front">
+        <div class="front-lead"><PostItem post={lead} lead /></div>
+        <div class="stream">
+          <h2 class="section-h mono">The stream — all posts, newest first</h2>
+          {rest.map((p) => <PostItem post={p} />)}
+        </div>
+      </div>
+    ) : (
+      <p class="empty">Nothing published yet.</p>
+    )}
+  </div>
+</Base>

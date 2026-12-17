@@ -1,0 +1,22 @@
+---
+// Zero-credential sharing: plain intent links, Copy Link and the Web Share API.
+// No SDKs, no API keys, no tracking scripts.
+interface Props { title: string; pageUrl: string; cardHref: string; cardName: string }
+const { title, pageUrl, cardHref, cardName } = Astro.props;
+const u = encodeURIComponent(pageUrl);
+const t = encodeURIComponent(title);
+const links = [
+  { label: 'X', href: 'https://x.com/intent/post?url=' + u + '&text=' + t },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/sharing/share-offsite/?url=' + u },
+  { label: 'Facebook', href: 'https://www.facebook.com/sharer/sharer.php?u=' + u },
+];
+---
+<section class="share" aria-label="Share this post">
+  <p class="mono share-h">Share</p>
+  <div class="share-row">
+    {links.map((l) => <a class="btn" href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a>)}
+    <button class="btn" type="button" data-copy-link={pageUrl}>Copy link</button>
+    <button class="btn" type="button" data-web-share data-title={title} data-url={pageUrl} hidden>Share…</button>
+    <a class="btn btn-accent" href={cardHref} download={cardName}>Download card (PNG)</a>
+  </div>
+</section>

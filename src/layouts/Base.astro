@@ -1,0 +1,81 @@
+---
+import '@fontsource-variable/newsreader';
+import '@fontsource-variable/newsreader/wght-italic.css';
+import '@fontsource-variable/source-serif-4';
+import '@fontsource-variable/source-serif-4/wght-italic.css';
+import '@fontsource-variable/inter';
+import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/ibm-plex-mono/500.css';
+import 'katex/dist/katex.min.css';
+import '../styles/global.css';
+import Masthead from '../components/Masthead.astro';
+import Footer from '../components/Footer.astro';
+import { SITE, url, absoluteUrl } from '../config';
+
+interface Props {
+  title?: string;
+  description?: string;
+  /** site-relative path of the OG image, e.g. /cards/og/slug.png */
+  image?: string;
+  imageAlt?: string;
+  type?: 'website' | 'article';
+  published?: Date;
+  modified?: Date;
+  accent?: string;
+  rss?: { title: string; href: string };
+  noindex?: boolean;
+}
+const { title, description = SITE.description, image = '/og-default.png', imageAlt, type = 'website', published, modified, accent, rss, noindex } = Astro.props;
+const fullTitle = title ? title + ' — ' + SITE.title : SITE.title + ' · ' + SITE.tagline;
+const path = Astro.url.pathname;
+const canonical = SITE.url + path;
+const ogImage = absoluteUrl(image);
+---
+<!doctype html>
+<html lang={SITE.lang} style={accent ? '--accent:' + accent : undefined}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content={SITE.author} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href={url('/favicon.svg')} />
+    <link rel="alternate" type="application/rss+xml" title={SITE.title + ' — all posts'} href={url('/rss.xml')} />
+    {rss && <link rel="alternate" type="application/rss+xml" title={rss.title} href={url(rss.href)} />}
+    <link rel="sitemap" href={url('/sitemap-index.xml')} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="theme-color" content="#F5F1E8" />
+    <meta property="og:site_name" content={SITE.title} />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={title ?? SITE.title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={imageAlt ?? (title ?? SITE.title)} />
+    <meta property="og:locale" content="en_GB" />
+    {published && <meta property="article:published_time" content={published.toISOString()} />}
+    {modified && <meta property="article:modified_time" content={modified.toISOString()} />}
+    {type === 'article' && <meta property="article:author" content={SITE.author} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title ?? SITE.title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={imageAlt ?? (title ?? SITE.title)} />
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <Masthead current={path} />
+    <main id="main" class="page">
+      <slot />
+    </main>
+    <Footer />
+    <script>
+      import '../scripts/enhance.ts';
+    </script>
+  </body>
+</html>

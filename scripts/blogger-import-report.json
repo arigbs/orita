@@ -1,0 +1,544 @@
+{
+  "generatedAt": "2026-12-17T01:39:05.890Z",
+  "sources": {
+    "designpages": {
+      "collection": "DesignPages",
+      "total": 49
+    },
+    "te-ki-ina-lo-gist": {
+      "collection": "te-ki-ina-lo-gist",
+      "total": 4
+    }
+  },
+  "downloaded": 0,
+  "broken": [
+    {
+      "slug": "2017-10-this-makes-you-recall-couple-of-veteran",
+      "url": "http://i.dailymail.co.uk/i/pix/2014/10/09/1412868065338_Image_galleryImage_Mandatory_Credit_Photo_by.JPG",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2012-09-artspace-roundup-4-virtual-reality",
+      "url": "http://www.designpages.biz/324695_10151229457048478_2019692853_o.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-05-earth-in-city",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/29oct%2705%20030.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-05-invisibility-remains-their-claim-to",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/1600/Aart%20of%20life.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-05-invisibility-remains-their-claim-to",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/Aart%20of%20life.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-05-invisibility-remains-their-claim-to",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/1600/MTN.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-05-invisibility-remains-their-claim-to",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/MTN.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-why-we-must-push-design-in-nigeria",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/1600/with%20tom.0.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-why-we-must-push-design-in-nigeria",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/with%20tom.0.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-why-we-must-push-design-in-nigeria",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/image%204.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-why-we-must-push-design-in-nigeria",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/3b.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-why-we-must-push-design-in-nigeria",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/1600/image%203.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-why-we-must-push-design-in-nigeria",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/image%203.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-shrine-architecture-meets-science",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/1600/adunni%20pixes6.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-shrine-architecture-meets-science",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/adunni%20pixes6.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-shrine-architecture-meets-science",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/1600/adunni%20pixes5.0.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-shrine-architecture-meets-science",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/adunni%20pixes5.0.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-shrine-architecture-meets-science",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/1600/adunni%20pixes2.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-shrine-architecture-meets-science",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/adunni%20pixes2.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-shrine-architecture-meets-science",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/1600/adunni%20%20pixes1.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-shrine-architecture-meets-science",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/adunni%20%20pixes1.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-differentiate-or-die",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/29oct%2705%20007.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-differentiate-or-die",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/29oct%2705%20004.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-whats-your-favourite-building",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/1600/CEEDI%20PLAZA%201.0.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2006-03-whats-your-favourite-building",
+      "url": "http://photos1.blogger.com/blogger/6605/2432/320/CEEDI%20PLAZA%201.0.jpg",
+      "status": "network-error",
+      "note": "fetch failed"
+    },
+    {
+      "slug": "2017-10-volkswagen-embraces-extensive-digital",
+      "url": "https://static.dezeen.com/uploads/2017/01/id-buzz-volkswagen-camper-van-electric-vehicles-technology-_dezeen_hero-1704x959.jpg",
+      "status": 522
+    }
+  ],
+  "posts": [
+    {
+      "slug": "2020-07-christopher-alexanders-pattern-language",
+      "blog": "designpages",
+      "title": "Christopher Alexander's Pattern Language finally comes full circle with Bruno Postle's Homemaker.",
+      "images": 2,
+      "localImages": 2
+    },
+    {
+      "slug": "2019-02-of-architecture-heroes-and-villains",
+      "blog": "designpages",
+      "title": "Of Architecture, Heroes and Villains.",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2019-02-the-hum-of-universe",
+      "blog": "designpages",
+      "title": "The Hum of The Universe",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2018-07-lagos-is-in-stranglehold",
+      "blog": "designpages",
+      "title": "Lagos is in a stranglehold",
+      "images": 4,
+      "localImages": 4
+    },
+    {
+      "slug": "2017-12-maslow-cnc-first-cut",
+      "blog": "designpages",
+      "title": "Maslow CNC First Cut",
+      "images": 4,
+      "localImages": 4
+    },
+    {
+      "slug": "2017-12-a-head-with-fela",
+      "blog": "designpages",
+      "title": "A-head with Fela",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2017-10-this-makes-you-recall-couple-of-veteran",
+      "blog": "designpages",
+      "title": "Reflecting on a Solar Reflector",
+      "images": 2,
+      "localImages": 1
+    },
+    {
+      "slug": "2016-03-on-zahas-ascension",
+      "blog": "designpages",
+      "title": "On Zaha’s Ascension",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2014-09-revisiting-lagos2060",
+      "blog": "designpages",
+      "title": "Revisiting LAGOS_2060",
+      "images": 2,
+      "localImages": 2
+    },
+    {
+      "slug": "2013-12-obsessing-on-national-theatre",
+      "blog": "designpages",
+      "title": "Obsessing over the National Theatre",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2013-07-vacancies-are-available-at-new-culture",
+      "blog": "designpages",
+      "title": "Exciting Opportunity for One year Creative Experience with Demas Nwoko",
+      "images": 5,
+      "localImages": 5
+    },
+    {
+      "slug": "2013-03-james-browns-ying-was-felas-yang",
+      "blog": "designpages",
+      "title": "James Brown's Ying was Fela's Yang",
+      "images": 0,
+      "localImages": 0
+    },
+    {
+      "slug": "2013-02-designpages-issue3",
+      "blog": "designpages",
+      "title": "DesignPages issue#3:",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2012-09-artspace-roundup-4-virtual-reality",
+      "blog": "designpages",
+      "title": "ArtSpace RoundUp #4: Virtual Reality ",
+      "images": 1,
+      "localImages": 0
+    },
+    {
+      "slug": "2012-06-invitation-to-artspace-roundup-3-this",
+      "blog": "designpages",
+      "title": "Invitation to ArtSpace RoundUp #3 this Saturday.",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2012-03-goethe-institut-announces-creative-call",
+      "blog": "designpages",
+      "title": "Goethe Institut Announces A Creative Call For Entries To Commemorate Their Fiftieth Anniversary in Nigeria",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2012-02-dada-collaborates-with-goethe-on",
+      "blog": "designpages",
+      "title": "DADA collaborates with Goethe on ArtSpace RoundUp",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2012-01-30-storey-hotel-built-in-just-15-days",
+      "blog": "designpages",
+      "title": "30-storey hotel built in just 15 days",
+      "images": 0,
+      "localImages": 0
+    },
+    {
+      "slug": "2011-12-designpages-issue-2-launches-via",
+      "blog": "designpages",
+      "title": "DesignPages Issue 2 launches via digital downloads",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2011-12-british-council-turns-out-impressive",
+      "blog": "designpages",
+      "title": "British Council turns out an impressive Creative Industries Expo",
+      "images": 4,
+      "localImages": 4
+    },
+    {
+      "slug": "2011-08-onyechi-is-built-solid",
+      "blog": "designpages",
+      "title": "Onyechi is built solid.",
+      "images": 2,
+      "localImages": 2
+    },
+    {
+      "slug": "2011-07-if-pool-guy-can-drive-ferrari",
+      "blog": "designpages",
+      "title": "If a Pool Guy can drive a Ferrari...",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2011-07-studio-prowl-with-design-sleuth",
+      "blog": "designpages",
+      "title": "Studio Prowl with the Design Sleuth:",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2011-07-3d-bootcamp",
+      "blog": "designpages",
+      "title": "3D BOOTCAMP",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2011-05-lagos-mapping-identity-crisis",
+      "blog": "designpages",
+      "title": "Lagos: Mapping an identity crisis.",
+      "images": 0,
+      "localImages": 0
+    },
+    {
+      "slug": "2011-02-architectural-identities-exhibition",
+      "blog": "designpages",
+      "title": "Architectural Identities: An Exhibition- Opening Night Friday 11th February 2011 at 7.30 pm",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2010-03-taming-taj-expensive-love-story",
+      "blog": "designpages",
+      "title": "Taming the Taj: An expensive love story.",
+      "images": 7,
+      "localImages": 7
+    },
+    {
+      "slug": "2010-03-when-soyinka-lodged-in-style-in-india",
+      "blog": "designpages",
+      "title": "When Soyinka lodged in style in India.",
+      "images": 5,
+      "localImages": 5
+    },
+    {
+      "slug": "2010-02-hare-and-tortoise-of-real-and-perceived",
+      "blog": "designpages",
+      "title": "The hare and the tortoise: of real and perceived growth.",
+      "images": 3,
+      "localImages": 3
+    },
+    {
+      "slug": "2010-01-for-small-londonna-flower-we-go-chop",
+      "blog": "designpages",
+      "title": "For ‘small London’...na flower we go chop?",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2009-09-reconstructing-twist-cube",
+      "blog": "designpages",
+      "title": "Reconstructing the Twist Cube.",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2009-08-bridging-possibilities",
+      "blog": "designpages",
+      "title": "Bridging Possibilities",
+      "images": 3,
+      "localImages": 3
+    },
+    {
+      "slug": "2009-01-welcome-to-world-of-dada",
+      "blog": "designpages",
+      "title": "Welcome to the world of DADA",
+      "images": 0,
+      "localImages": 0
+    },
+    {
+      "slug": "2008-07-design-doesnt-need-enabling-environment",
+      "blog": "designpages",
+      "title": "Design doesn't need an enabling environment. - Patrick Koshoni.",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2008-06-graffiti-city",
+      "blog": "designpages",
+      "title": "Graffiti City",
+      "images": 3,
+      "localImages": 3
+    },
+    {
+      "slug": "2008-06-definition-of-rude",
+      "blog": "designpages",
+      "title": "The definition of RUDE",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2008-05-architects-benefit-from-organized",
+      "blog": "designpages",
+      "title": "Architects benefit from an organized society- Ben Eboh",
+      "images": 2,
+      "localImages": 2
+    },
+    {
+      "slug": "2008-05-cape-town-journal",
+      "blog": "designpages",
+      "title": "The Cape Town Journal",
+      "images": 3,
+      "localImages": 3
+    },
+    {
+      "slug": "2008-04-meet-animator",
+      "blog": "designpages",
+      "title": "Meet the Animator.",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2008-04-ten-design-lessons-from-richard-branson",
+      "blog": "designpages",
+      "title": "Ten Design Lessons from Richard Branson.",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2006-07-whatever-happened-to-cia",
+      "blog": "designpages",
+      "title": "Whatever happened to the CIA?",
+      "images": 0,
+      "localImages": 0
+    },
+    {
+      "slug": "2006-05-john-and-jill-godwinseptuagenarian",
+      "blog": "designpages",
+      "title": "John and Jill Godwin…septuagenarian architects, still  married in love, profession and practice.",
+      "images": 0,
+      "localImages": 0
+    },
+    {
+      "slug": "2006-05-earth-in-city",
+      "blog": "designpages",
+      "title": "EARTH IN THE CITY",
+      "images": 1,
+      "localImages": 0
+    },
+    {
+      "slug": "2006-05-invisibility-remains-their-claim-to",
+      "blog": "designpages",
+      "title": "Invisibility remains their claim to fame.",
+      "images": 2,
+      "localImages": 0
+    },
+    {
+      "slug": "2006-03-why-we-must-push-design-in-nigeria",
+      "blog": "designpages",
+      "title": "Why we must push Design in Nigeria.",
+      "images": 4,
+      "localImages": 0
+    },
+    {
+      "slug": "2006-03-old-glover-back-in-lagos-hustle",
+      "blog": "designpages",
+      "title": "Old Glover… back in the Lagos hustle.",
+      "images": 0,
+      "localImages": 0
+    },
+    {
+      "slug": "2006-03-shrine-architecture-meets-science",
+      "blog": "designpages",
+      "title": "Shrine Architecture meets Science Fiction.",
+      "images": 4,
+      "localImages": 0
+    },
+    {
+      "slug": "2006-03-differentiate-or-die",
+      "blog": "designpages",
+      "title": "‘Differentiate or Die’.",
+      "images": 2,
+      "localImages": 0
+    },
+    {
+      "slug": "2006-03-whats-your-favourite-building",
+      "blog": "designpages",
+      "title": "What’s your favourite building?",
+      "images": 1,
+      "localImages": 0
+    },
+    {
+      "slug": "2026-09-ai-is-having-copyright-and-attribution",
+      "blog": "te-ki-ina-lo-gist",
+      "title": "AI is having 'copyright' and 'attribution' for dinner, but don't panic....yet...or maybe you should.",
+      "images": 1,
+      "localImages": 1
+    },
+    {
+      "slug": "2021-04-godots-growing-relevance-for-open",
+      "blog": "te-ki-ina-lo-gist",
+      "title": "Godot's growing relevance for open source tooling and future potential for the AEC industry.",
+      "images": 3,
+      "localImages": 3
+    },
+    {
+      "slug": "2017-10-volkswagen-embraces-extensive-digital",
+      "blog": "te-ki-ina-lo-gist",
+      "title": "Volkswagen embraces an extensive digital strategy",
+      "images": 1,
+      "localImages": 0
+    },
+    {
+      "slug": "2017-01-another-lucid-piece-from-achille-mbembe",
+      "blog": "te-ki-ina-lo-gist",
+      "title": "Another lucid piece from Achille Mbembe, which resonates greatly with a lot of my thoughts about the confluence of Africa's 'pre-digital' worldviews and mythologies with the realities of today's digital world. The piece is made more poignant by the alarm bells it rings at a universal level: \"A different kind of human entangled with objects, technologies and other living or animate things is therefore being constituted through and within digital technologies and new media forms. This is not at all the liberal individual who, not so long ago, we believed could be the subject of democracy. This new order of things has serious implications for our traditional understanding of the political, of freedom and self-government. Since modernity, every project of genuine human emancipation has aimed at preventing the human from being treated as an object and ultimately from being turned into waste.\" http://ift.tt/2iXVwcj",
+      "images": 0,
+      "localImages": 0
+    }
+  ]
+}

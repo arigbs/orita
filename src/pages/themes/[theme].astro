@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostItem from '../../components/PostItem.astro';
+import { getThemes, type ThemeGroup } from '../../lib/posts';
+import { url } from '../../config';
+export async function getStaticPaths() {
+  return (await getThemes()).map((t) => ({ params: { theme: t.slug }, props: { theme: t } }));
+}
+interface Props { theme: ThemeGroup }
+const { theme } = Astro.props;
+---
+<Base title={'#' + theme.name} description={'Posts on ' + theme.name + ' across all Oríta collections.'}>
+  <div class="wrap">
+    <header class="shelf-head">
+      <p class="mono shelf-kicker"><a href={url('/themes/')}>#themes</a></p>
+      <h1 class="shelf-title">#{theme.name}</h1>
+      <p class="mono shelf-meta">{theme.posts.length} {theme.posts.length === 1 ? 'post' : 'posts'}</p>
+    </header>
+    <div class="stream stream-shelf">
+      {theme.posts.map((p) => <PostItem post={p} />)}
+    </div>
+  </div>
+</Base>

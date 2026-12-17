@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getThemes, getPosts, primaryCollection } from '../../lib/posts';
+import { url } from '../../config';
+const themes = await getThemes();
+const total = (await getPosts()).length;
+---
+<Base title="#themes" description="Cross-cutting themes connecting posts across every collection and the uncollected musings.">
+  <div class="wrap">
+    <header class="shelf-head">
+      <p class="mono shelf-kicker">Index</p>
+      <h1 class="shelf-title">#themes</h1>
+      <p class="shelf-intro">Threads that cut across DesignPages, te-ki-ina-lo-gist, What if! and the uncollected musings. Collections are shelves; themes are the paths between them.</p>
+    </header>
+    {themes.length ? (
+      <ul class="theme-index">
+        {themes.map((t) => (
+          <li>
+            <a href={url('/themes/' + t.slug + '/')}><span class="mono">#{t.name}</span></a>
+            <span class="theme-dots" aria-hidden="true">
+              {t.posts.map((p) => <i style={'--cue:' + (primaryCollection(p)?.color ?? '#D5CEC0')}></i>)}
+            </span>
+            <span class="mono theme-count">{t.posts.length}</span>
+          </li>
+        ))}
+      </ul>
+    ) : <p class="empty">No themes yet.</p>}
+    <p class="mono shelf-meta">{themes.length} themes across {total} posts</p>
+  </div>
+</Base>
