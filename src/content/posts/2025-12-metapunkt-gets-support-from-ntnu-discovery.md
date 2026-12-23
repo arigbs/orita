@@ -4,14 +4,14 @@ date: "2025-12-15T12:00:00.000Z"
 collections: ["What if!"]
 themes: []
 sourceUrl: "https://www.metapunkt.org/stories-updates/metapunkt-gets-support-from-ntnu-discovery"
-heroImage: "/media/posts/2025-12-metapunkt-gets-support-from-ntnu-discovery/01-hero.png"
+heroImage: "/media/posts/2025-12-metapunkt-gets-support-from-ntnu-discovery/02-img.png"
 importedFrom: metapunkt
 ---
-![Metapunkt gets support from NTNU Discovery](/media/posts/2025-12-metapunkt-gets-support-from-ntnu-discovery/02-img.png)
+![NTNU Discovery logo](/media/posts/2025-12-metapunkt-gets-support-from-ntnu-discovery/01-hero.png#small)
 
-![Metapunkt gets support from NTNU Discovery](/media/posts/2025-12-metapunkt-gets-support-from-ntnu-discovery/03-img.png)
+![ScenSyn scenario synthesis engine interface](/media/posts/2025-12-metapunkt-gets-support-from-ntnu-discovery/03-img.png)
 
-![Metapunkt gets support from NTNU Discovery](/media/posts/2025-12-metapunkt-gets-support-from-ntnu-discovery/04-img.png)
+![SynAxes tools interface in Synesyn](/media/posts/2025-12-metapunkt-gets-support-from-ntnu-discovery/04-img.png)
 
 ## Metapunkt Receives Support from NTNU Discovery, for Synesyn
 

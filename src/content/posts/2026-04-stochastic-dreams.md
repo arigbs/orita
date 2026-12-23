@@ -35,7 +35,7 @@ importedFrom: metapunkt
 ![View of the installation showing the Lubi board and the Stochastic Dream Box at the rear](/media/posts/2026-04-stochastic-dreams/10-img.jpg)
 *View of the installation showing the Lubi board and the Stochastic Dream Box at the rear*
 
-![Stochastic Dreams](/media/posts/2026-04-stochastic-dreams/11-img.jpg)
+![Stochastic Dreams](/media/posts/2026-04-stochastic-dreams/11-img.jpg#medium)
 
 Within the wider *Forward Remembrance* trajectory, *Stochastic Dreams* became the point where the research moved from proposing *Latent Reality* to staging it as an encounter. The installation asked how futures become thinkable when memory, desire, symbolic systems, generative AI, and participant choice are placed in the same field of influence.
 
@@ -43,9 +43,9 @@ The work treats a generated output as a closure: one manifestation drawn from a 
 
 In this sense, *Stochastic Dreams* functions as a social dreaming apparatus. It makes future-making experiential, probabilistic, and collective. The work does not present utopia as a finished destination, but as a latent configuration that may be surfaced, tested, resisted, and transformed through symbolic and computational play.
 
-![Stochastic Dreams](/media/posts/2026-04-stochastic-dreams/12-img.jpg)
+![Stochastic Dreams](/media/posts/2026-04-stochastic-dreams/12-img.jpg#medium)
 
-![Stochastic Dreams](/media/posts/2026-04-stochastic-dreams/13-img.jpg)
+![Stochastic Dreams](/media/posts/2026-04-stochastic-dreams/13-img.jpg#medium)
 
 ## Forward Remembrance at Meta.Morf 2026
 

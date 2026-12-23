@@ -117,7 +117,8 @@ img { max-width: 100%; height: auto; }
 .article-deck { font-family: var(--display); font-style: italic; font-size: 1.32rem; color: #3a3631; max-width: 46ch; margin: 0 auto 1rem; line-height: 1.4; }
 .article-byline { color: var(--muted); margin: 0; }
 .article-head .themes { justify-content: center; }
-.hero { max-width: 1000px; margin: 0 auto 2.2rem; }
+.hero { max-width: min(1000px, 100%); width: fit-content; margin: 0 auto 2.2rem; }
+.hero img { display: block; margin: 0 auto; max-height: 72vh; width: auto; max-width: 100%; }
 
 /* Prose */
 .prose { max-width: var(--measure); margin: 0 auto; overflow-wrap: break-word; }
@@ -132,14 +133,14 @@ img { max-width: 100%; height: auto; }
 .prose ul, .prose ol { padding-left: 1.4em; margin: 0 0 1.15em; }
 .prose li { margin: 0.3em 0; }
 .prose hr { border: 0; border-top: 1px solid var(--rule); margin: 2.4em auto; width: 40%; }
-.prose img { display: block; margin: 1.6em auto; border: 1px solid var(--rule); background: var(--linen); }
+.prose img { display: block; margin: 1.6em auto; max-height: 82vh; width: auto; max-width: 100%; border: 1px solid var(--rule); background: var(--linen); }
 .prose figure { margin: 2em 0; }
 .prose figure img { margin: 0 auto; }
 .prose figure.wide { margin-left: calc(-1 * min(8vw, 120px)); margin-right: calc(-1 * min(8vw, 120px)); }
-.prose figure.wide img { width: 100%; }
+.prose figure.wide img { width: 100%; max-height: none; }
 .prose figure.img-medium { max-width: 75%; margin-left: auto; margin-right: auto; }
 .prose figure.img-small { max-width: 50%; margin-left: auto; margin-right: auto; }
-.prose figure.img-medium img, .prose figure.img-small img { width: 100%; }
+.prose figure.img-medium img, .prose figure.img-small img { width: auto; max-width: 100%; }
 @media (max-width: 640px) { .prose figure.img-small { max-width: 85%; } .prose figure.img-medium { max-width: 100%; } }
 .prose figcaption, .hero figcaption, .media figcaption { font-family: var(--ui); font-size: 0.82rem; color: var(--muted); margin-top: 0.6em; line-height: 1.45; text-align: left; border-left: 2px solid var(--rule); padding-left: 0.7em; }
 .img-unavailable { display: block; margin: 1.4em 0; padding: 0.9em 1em; background: var(--linen); border: 1px dashed var(--rule); font-family: var(--mono); font-size: 0.76rem; color: var(--muted); text-align: center; }
