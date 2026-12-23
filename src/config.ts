@@ -1,7 +1,8 @@
 // ─────────────────────────────────────────────────────────────────────────────
 // Oríta — central site configuration.
-// Editable site copy (title, header meaning, tagline, links, collections) lives
-// in src/data/site.json so it can be edited visually in Pages CMS.
+// Editable site copy (title, header meaning, tagline, links, collections,
+// stream heading, footer note, time zone and accent colour) lives in
+// src/data/site.json so it can be edited visually in Pages CMS.
 // Moving to a custom domain later? Change SITE.url (and set SITE.base to "")
 // here; every link, asset, feed, search index and share card follows.
 // ─────────────────────────────────────────────────────────────────────────────
@@ -14,14 +15,16 @@ export const SITE = {
   /** Sub-path the site lives under ('' for a custom domain at the root). */
   base: '/orita',
   title: siteData.title,
-  /** Yoruba: crossroads, a meeting point. */
+  /** Header subtitle shown beside the edition date. */
   meaning: siteData.meaning,
   tagline: siteData.tagline,
   description: siteData.description,
   author: siteData.author,
+  streamHeading: siteData.streamHeading || 'The stream — all posts, newest first',
+  footerNote: siteData.footerNote || 'Static, portable, no trackers',
   lang: 'en',
-  /** Time zone used to print post dates. */
-  timeZone: 'Africa/Lagos',
+  /** Time zone used to print post dates and the masthead edition date. */
+  timeZone: siteData.timeZone || 'Africa/Lagos',
   links: siteData.links,
 } as const;
 
@@ -53,7 +56,7 @@ export interface CollectionMeta {
 
 export const COLLECTIONS: CollectionMeta[] = siteData.collections as CollectionMeta[];
 
-export const ACCENT = '#B4432C';
+export const ACCENT = siteData.accentColor || '#B4432C';
 export const UNCOLLECTED_COLOR = '#D5CEC0';
 
 /** Prefix a site-relative path with the base path. url('/posts/x/') -> '/orita/posts/x/' */

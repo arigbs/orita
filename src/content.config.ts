@@ -22,4 +22,13 @@ const posts = defineCollection({
   }),
 });
 
-export const collections = { posts };
+const pages = defineCollection({
+  loader: glob({ base: './src/content/pages', pattern: '**/*.md' }),
+  schema: z.object({
+    kicker: z.string(),
+    title: z.string(),
+    deck: z.string(),
+  }),
+});
+
+export const collections = { posts, pages };

@@ -10,7 +10,7 @@ import 'katex/dist/katex.min.css';
 import '../styles/global.css';
 import Masthead from '../components/Masthead.astro';
 import Footer from '../components/Footer.astro';
-import { SITE, url, absoluteUrl } from '../config';
+import { SITE, ACCENT, url, absoluteUrl } from '../config';
 
 interface Props {
   title?: string;
@@ -32,7 +32,7 @@ const canonical = SITE.url + path;
 const ogImage = absoluteUrl(image);
 ---
 <!doctype html>
-<html lang={SITE.lang} style={accent ? '--accent:' + accent : undefined}>
+<html lang={SITE.lang} style={'--accent:' + (accent ?? ACCENT)}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />

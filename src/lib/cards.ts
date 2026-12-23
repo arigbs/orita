@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
-import { SITE, UNCOLLECTED_COLOR } from '../config';
+import { SITE, ACCENT, UNCOLLECTED_COLOR } from '../config';
 import { type Post, primaryCollection, excerpt, formatDate } from './posts';
 
 const PAPER = '#F5F1E8';
@@ -13,7 +13,7 @@ const LINEN = '#ECE6D8';
 const INK = '#1A1917';
 const MUTED = '#5E5A52';
 const RULE = '#D5CEC0';
-const LATERITE = '#B4432C';
+const LATERITE = ACCENT;
 
 type Weight = 400 | 500 | 600 | 700;
 const SUBSETS = ['latin', 'latin-ext', 'vietnamese'];

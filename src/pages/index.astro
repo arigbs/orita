@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import PostItem from '../components/PostItem.astro';
 import { getPosts, COLLECTIONS, getCollectionPosts } from '../lib/posts';
-import { url } from '../config';
+import { SITE, url } from '../config';
 const posts = await getPosts();
 const [lead, ...rest] = posts;
 const counts = await Promise.all(COLLECTIONS.map(async (c) => ({ ...c, n: (await getCollectionPosts(c.name)).length })));
@@ -21,7 +21,7 @@ const counts = await Promise.all(COLLECTIONS.map(async (c) => ({ ...c, n: (await
       <div class="front">
         <div class="front-lead"><PostItem post={lead} lead /></div>
         <div class="stream">
-          <h2 class="section-h mono">The stream — all posts, newest first</h2>
+          <h2 class="section-h mono">{SITE.streamHeading}</h2>
           {rest.map((p) => <PostItem post={p} />)}
         </div>
       </div>

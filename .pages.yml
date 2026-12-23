@@ -104,7 +104,7 @@ content:
         label: Header subtitle
         type: string
         required: true
-        description: Shown in the top masthead strip beside the edition date (e.g. "Yoruba for crossroads — a meeting point") and in the footer.
+        description: Shown in the top masthead strip beside the edition date and in the footer.
       - name: tagline
         label: Tagline
         type: string
@@ -119,6 +119,26 @@ content:
         label: Author
         type: string
         required: true
+      - name: streamHeading
+        label: Homepage stream heading
+        type: string
+        required: true
+        description: Section heading above the chronological post list on the homepage.
+      - name: footerNote
+        label: Footer note
+        type: string
+        required: true
+        description: Short line shown in the bottom footer bar beside the copyright and Colophon link.
+      - name: timeZone
+        label: Time zone
+        type: string
+        required: true
+        description: IANA time zone used for post dates and the masthead edition date (e.g. Africa/Lagos or Europe/Oslo).
+      - name: accentColor
+        label: Accent colour
+        type: string
+        required: true
+        description: Default site-wide accent hex colour (e.g. #B4432C). Collection pages still use their own colour.
       - name: links
         label: Links
         type: object
@@ -190,3 +210,30 @@ content:
             label: Introduction
             type: text
             required: true
+
+  - name: about
+    label: About Page
+    type: file
+    path: src/content/pages/about.md
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: kicker
+        label: Kicker
+        type: string
+        required: true
+        description: Small mono eyebrow label shown above the page title.
+      - name: title
+        label: Page title
+        type: string
+        required: true
+      - name: deck
+        label: Intro deck
+        type: text
+        required: true
+        description: Standfirst paragraph shown directly below the title.
+      - name: body
+        label: Body
+        type: rich-text
+        description: Main prose sections of the About page. The Collections shelf and Elsewhere links are rendered automatically from Site Settings.
