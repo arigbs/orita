@@ -1,29 +1,28 @@
 // ─────────────────────────────────────────────────────────────────────────────
 // Oríta — central site configuration.
+// Editable site copy (title, header meaning, tagline, links, collections) lives
+// in src/data/site.json so it can be edited visually in Pages CMS.
 // Moving to a custom domain later? Change SITE.url (and set SITE.base to "")
 // here; every link, asset, feed, search index and share card follows.
 // ─────────────────────────────────────────────────────────────────────────────
+
+import siteData from './data/site.json' with { type: 'json' };
 
 export const SITE = {
   /** Origin the site is served from (no trailing slash). */
   url: 'https://arigbs.github.io',
   /** Sub-path the site lives under ('' for a custom domain at the root). */
   base: '/orita',
-  title: 'Oríta',
+  title: siteData.title,
   /** Yoruba: crossroads, a meeting point. */
-  meaning: 'Yoruba for crossroads — a meeting point',
-  tagline: 'A crossroads of design, technology and speculation',
-  description:
-    'Oríta is the publishing home of Ayodele Arigbabu: DesignPages, te-ki-ina-lo-gist, What if! and occasional musings, meeting at one crossroads.',
-  author: 'Ayodele Arigbabu',
+  meaning: siteData.meaning,
+  tagline: siteData.tagline,
+  description: siteData.description,
+  author: siteData.author,
   lang: 'en',
   /** Time zone used to print post dates. */
   timeZone: 'Africa/Lagos',
-  links: {
-    metapunkt: { label: 'Metapunkt', href: 'https://metapunkt.org' },
-    dadaUniverse: { label: 'Dada Universe', href: 'https://github.com/arigbs' },
-    source: { label: 'Source on GitHub', href: 'https://github.com/arigbs/orita' },
-  },
+  links: siteData.links,
 } as const;
 
 /**
@@ -52,32 +51,7 @@ export interface CollectionMeta {
   intro: string;
 }
 
-export const COLLECTIONS: CollectionMeta[] = [
-  {
-    name: 'DesignPages',
-    slug: 'designpages',
-    color: '#8C4A2F',
-    kicker: 'Architecture · Urbanism · Spatial design',
-    intro:
-      'Architecture, urbanism and spatial design — from the DesignPages archive (2006 onward) to LAGOS_2060 and the cities still to be imagined.',
-  },
-  {
-    name: 'te-ki-ina-lo-gist',
-    slug: 'te-ki-ina-lo-gist',
-    color: '#2B5B64',
-    kicker: 'AI · Creative tech · Open tools',
-    intro:
-      'Notes from the workbench of a creative technologist: AI, creative technology, Godot, and open-source tooling.',
-  },
-  {
-    name: 'What if!',
-    slug: 'what-if',
-    color: '#B4432C',
-    kicker: 'Artistic research · Speculation · Works in progress',
-    intro:
-      'Artistic research, speculation and works in progress — questions asked out loud before they have answers.',
-  },
-];
+export const COLLECTIONS: CollectionMeta[] = siteData.collections as CollectionMeta[];
 
 export const ACCENT = '#B4432C';
 export const UNCOLLECTED_COLOR = '#D5CEC0';

@@ -1,0 +1,44 @@
+{
+  "title": "Oríta",
+  "meaning": "Yoruba for crossroads — a meeting point",
+  "tagline": "A crossroads of design, technology and speculation",
+  "description": "Oríta is the publishing home of Ayodele Arigbabu: DesignPages, te-ki-ina-lo-gist, What if! and occasional musings, meeting at one crossroads.",
+  "author": "Ayodele Arigbabu",
+  "links": {
+    "metapunkt": {
+      "label": "Metapunkt",
+      "href": "https://metapunkt.org"
+    },
+    "dadaUniverse": {
+      "label": "Dada Universe",
+      "href": "https://github.com/arigbs"
+    },
+    "source": {
+      "label": "Source on GitHub",
+      "href": "https://github.com/arigbs/orita"
+    }
+  },
+  "collections": [
+    {
+      "name": "DesignPages",
+      "slug": "designpages",
+      "color": "#8C4A2F",
+      "kicker": "Architecture · Urbanism · Spatial design",
+      "intro": "Architecture, urbanism and spatial design — from the DesignPages archive (2006 onward) to LAGOS_2060 and the cities still to be imagined."
+    },
+    {
+      "name": "te-ki-ina-lo-gist",
+      "slug": "te-ki-ina-lo-gist",
+      "color": "#2B5B64",
+      "kicker": "AI · Creative tech · Open tools",
+      "intro": "Notes from the workbench of a creative technologist: AI, creative technology, Godot, and open-source tooling."
+    },
+    {
+      "name": "What if!",
+      "slug": "what-if",
+      "color": "#B4432C",
+      "kicker": "Artistic research · Speculation · Works in progress",
+      "intro": "Artistic research, speculation and works in progress — questions asked out loud before they have answers."
+    }
+  ]
+}

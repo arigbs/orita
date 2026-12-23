@@ -1,0 +1,192 @@
+media:
+  input: public/media/posts
+  output: /media/posts
+  categories: [image]
+  rename: safe
+
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: src/content/posts
+    filename: "{year}-{month}-{primary}.md"
+    view:
+      fields: [title, date, collections, draft]
+      primary: title
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+        options:
+          time: true
+          timezone: Africa/Lagos
+          format: "yyyy-MM-dd'T'HH:mm:ssXXX"
+      - name: updated
+        label: Updated
+        type: date
+        default: ""
+        options:
+          time: true
+          timezone: Africa/Lagos
+          format: "yyyy-MM-dd'T'HH:mm:ssXXX"
+      - name: summary
+        label: Summary
+        type: text
+        description: Optional short deck shown below the title, in feeds and on share cards.
+      - name: collections
+        label: Collections
+        type: select
+        description: Leave empty for an uncollected musing.
+        options:
+          multiple: true
+          values:
+            - DesignPages
+            - te-ki-ina-lo-gist
+            - "What if!"
+      - name: themes
+        label: Themes
+        type: string
+        list: true
+        description: Cross-cutting #themes (e.g. architecture, AI, Lagos).
+      - name: heroImage
+        label: Hero image
+        type: image
+        description: Optional lead image shown at the top of the post.
+      - name: heroCaption
+        label: Hero caption
+        type: string
+      - name: draft
+        label: Draft
+        type: boolean
+        default: false
+        description: Hides the post from the live site (files in a public repo are still readable on GitHub).
+      - name: comments
+        label: Comments
+        type: boolean
+        default: true
+      - name: sourceUrl
+        label: Source URL
+        type: string
+        description: Original URL for archived or cross-posted pieces.
+      - name: importedFrom
+        label: Imported from
+        type: string
+        hidden: true
+      - name: bloggerId
+        label: Blogger ID
+        type: string
+        hidden: true
+      - name: body
+        label: Body
+        type: rich-text
+
+  - name: site
+    label: Site Settings
+    type: file
+    path: src/data/site.json
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: title
+        label: Site title
+        type: string
+        required: true
+      - name: meaning
+        label: Header subtitle
+        type: string
+        required: true
+        description: Shown in the top masthead strip beside the edition date (e.g. "Yoruba for crossroads — a meeting point") and in the footer.
+      - name: tagline
+        label: Tagline
+        type: string
+        required: true
+        description: Shown directly under the wordmark in the masthead and in the footer.
+      - name: description
+        label: Site description
+        type: text
+        required: true
+        description: Default meta description and RSS feed summary.
+      - name: author
+        label: Author
+        type: string
+        required: true
+      - name: links
+        label: Links
+        type: object
+        description: External links shown in the footer and on the About page.
+        fields:
+          - name: metapunkt
+            label: Metapunkt
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: href
+                label: URL
+                type: string
+                required: true
+          - name: dadaUniverse
+            label: Dada Universe
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: href
+                label: URL
+                type: string
+                required: true
+          - name: source
+            label: Source on GitHub
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: href
+                label: URL
+                type: string
+                required: true
+      - name: collections
+        label: Collections
+        type: object
+        list:
+          collapsible:
+            collapsed: false
+            summary: "{name}"
+        description: Collection shelves shown in the navigation, homepage strip and About page. Keep name and slug unchanged unless updating post frontmatter.
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: slug
+            label: Slug
+            type: string
+            required: true
+          - name: color
+            label: Accent colour
+            type: string
+            required: true
+            description: Hex colour, e.g. #8C4A2F.
+          - name: kicker
+            label: Kicker
+            type: string
+            required: true
+          - name: intro
+            label: Introduction
+            type: text
+            required: true
