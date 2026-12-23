@@ -3,7 +3,7 @@ title: "The Hum of The Universe"
 date: "2019-02-17T11:43:00.001+01:00"
 updated: "2019-02-17T11:43:34.081+01:00"
 collections: ["DesignPages", "What if!"]
-themes: []
+themes: ["architecture", "cultural-memory", "speculative-futures"]
 sourceUrl: "https://designpages.blogspot.com/2019/02/the-hum-of-universe.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-6602505829522349183"

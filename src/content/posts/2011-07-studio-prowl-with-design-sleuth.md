@@ -3,7 +3,7 @@ title: "Studio Prowl with the Design Sleuth:"
 date: "2011-07-20T19:05:00.001+01:00"
 updated: "2011-07-30T13:34:33.351+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["architecture", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2011/07/studio-prowl-with-design-sleuth.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-7762008354885249273"

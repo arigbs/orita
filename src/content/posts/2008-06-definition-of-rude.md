@@ -3,7 +3,7 @@ title: "The definition of RUDE"
 date: "2008-06-10T18:32:00.005+01:00"
 updated: "2008-06-10T19:59:56.292+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["design-culture", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2008/06/definition-of-rude.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-5574393859881320220"

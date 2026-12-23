@@ -3,7 +3,7 @@ title: "What’s your favourite building?"
 date: "2006-03-08T06:11:00.000+01:00"
 updated: "2006-03-08T06:36:31.183+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["architecture", "lagos", "design-culture"]
 sourceUrl: "https://designpages.blogspot.com/2006/03/whats-your-favourite-building.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-114179543872788777"

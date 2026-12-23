@@ -3,7 +3,7 @@ title: "Spending this weekend at the African Futures Festival in Lagos......and 
 date: "2015-10-31T13:09:21.000Z"
 updated: "2015-11-08T11:14:57.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["speculative-futures", "lagos", "artistic-research"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/spending-this-weekend-at-the-african-futures-festival-in-lagosand-its--1444662541.html"
 importedFrom: wayback
 ---

@@ -3,7 +3,7 @@ title: "Lagos: Mapping an identity crisis."
 date: "2011-05-01T17:22:00.000+01:00"
 updated: "2011-05-01T17:22:28.341+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["urbanism", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2011/05/lagos-mapping-identity-crisis.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-3400786393384113568"

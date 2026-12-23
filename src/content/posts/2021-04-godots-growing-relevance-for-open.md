@@ -3,7 +3,7 @@ title: "Godot's growing relevance for open source tooling and future potential f
 date: "2021-04-18T01:29:00.000-07:00"
 updated: "2021-04-18T01:29:26.792-07:00"
 collections: ["te-ki-ina-lo-gist", "DesignPages"]
-themes: []
+themes: ["architecture", "creative-technology", "open-source"]
 sourceUrl: "https://te-ki-ina-lo-gist.blogspot.com/2021/04/godots-growing-relevance-for-open.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-1092464278720742275.post-4390726742866857408"

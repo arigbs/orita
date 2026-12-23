@@ -3,7 +3,7 @@ title: "Exciting Opportunity for One year Creative Experience with Demas Nwoko"
 date: "2013-07-20T02:25:00.000+01:00"
 updated: "2015-08-08T22:54:52.618+01:00"
 collections: ["DesignPages"]
-themes: ["Announcement!"]
+themes: ["architecture", "design-culture"]
 sourceUrl: "https://designpages.blogspot.com/2013/07/vacancies-are-available-at-new-culture.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-7427963877803232914"

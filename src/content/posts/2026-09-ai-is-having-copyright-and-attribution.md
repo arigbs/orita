@@ -3,7 +3,7 @@ title: "AI is having 'copyright' and 'attribution' for dinner, but don't panic..
 date: "2026-09-12T11:56:32.531-07:00"
 updated: "2026-09-12T11:56:32.531-07:00"
 collections: ["te-ki-ina-lo-gist", "What if!"]
-themes: []
+themes: ["ai", "tech-and-society", "speculative-futures"]
 sourceUrl: "https://te-ki-ina-lo-gist.blogspot.com/2026/09/ai-is-having-copyright-and-attribution.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-1092464278720742275.post-2383315744976937712"

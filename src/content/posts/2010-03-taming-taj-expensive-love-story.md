@@ -3,7 +3,7 @@ title: "Taming the Taj: An expensive love story."
 date: "2010-03-05T00:18:00.000+01:00"
 updated: "2010-03-05T00:18:59.961+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["architecture", "cultural-memory"]
 sourceUrl: "https://designpages.blogspot.com/2010/03/taming-taj-expensive-love-story.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-8001138566741384598"

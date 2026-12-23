@@ -2,7 +2,7 @@
 title: "Metapunkt gets support from NTNU Discovery"
 date: "2025-12-15T12:00:00.000Z"
 collections: ["What if!", "te-ki-ina-lo-gist"]
-themes: []
+themes: ["ai", "open-source", "speculative-futures"]
 sourceUrl: "https://www.metapunkt.org/stories-updates/metapunkt-gets-support-from-ntnu-discovery"
 heroImage: "/media/posts/2025-12-metapunkt-gets-support-from-ntnu-discovery/02-img.png"
 importedFrom: metapunkt

@@ -3,7 +3,7 @@ title: "DADA collaborates with Goethe on ArtSpace RoundUp"
 date: "2012-02-11T07:07:00.001+01:00"
 updated: "2012-02-11T07:10:50.146+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["artistic-research", "urbanism", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2012/02/dada-collaborates-with-goethe-on.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-3156166222647626104"

@@ -3,7 +3,7 @@ title: "Playground: Rendering / Matrix & Audio Visualizer Study"
 date: "2016-08-09T06:39:00.000Z"
 updated: "2016-08-09T07:17:08.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/built-off-lessons-learnt-from-jasper-flicks-rendering-matrix-tutorial--1965100837.html"
 importedFrom: wayback
 ---

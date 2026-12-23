@@ -3,7 +3,7 @@ title: "Of Architecture, Heroes and Villains."
 date: "2019-02-17T13:41:00.000+01:00"
 updated: "2019-02-17T13:41:50.490+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["architecture", "design-culture"]
 sourceUrl: "https://designpages.blogspot.com/2019/02/of-architecture-heroes-and-villains.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-4259424864932814251"

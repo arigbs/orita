@@ -2,7 +2,7 @@
 title: "Stochastic Dreams"
 date: "2026-04-21T12:00:00.000Z"
 collections: ["What if!", "te-ki-ina-lo-gist"]
-themes: []
+themes: ["artistic-research", "ai", "creative-technology"]
 sourceUrl: "https://www.metapunkt.org/stories-updates/stochastic-dreams"
 heroImage: "/media/posts/2026-04-stochastic-dreams/01-hero.jpg"
 heroCaption: "Lubi board with Stochastic Dream Box in the background"

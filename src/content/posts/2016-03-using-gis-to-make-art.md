@@ -3,7 +3,7 @@ title: "Using GIS to make art"
 date: "2016-03-05T03:50:36.000Z"
 updated: "2016-03-05T03:54:48.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology", "artistic-research"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/using-gis-to-make-art-1642760332.html"
 importedFrom: wayback
 ---

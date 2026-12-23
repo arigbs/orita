@@ -3,7 +3,7 @@ title: "30-storey hotel built in just 15 days"
 date: "2012-01-09T21:22:00.000+01:00"
 updated: "2012-01-09T21:22:08.953+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["architecture", "tech-and-society"]
 sourceUrl: "https://designpages.blogspot.com/2012/01/30-storey-hotel-built-in-just-15-days.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-4008473362231226059"

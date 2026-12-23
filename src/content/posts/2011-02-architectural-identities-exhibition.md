@@ -3,7 +3,7 @@ title: "Architectural Identities: An Exhibition- Opening Night Friday 11th Febru
 date: "2011-02-06T10:37:00.000+01:00"
 updated: "2011-02-06T10:37:06.097+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["architecture", "artistic-research"]
 sourceUrl: "https://designpages.blogspot.com/2011/02/architectural-identities-exhibition.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-3400096542306164397"

@@ -3,7 +3,7 @@ title: "Could get boring or overwhelming...."
 date: "2016-03-09T13:46:42.000Z"
 updated: "2016-03-09T13:49:10.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology", "speculative-futures", "urbanism"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/could-get-boring-or-overwhelming-1651339190.html"
 heroImage: "/media/posts/2016-03-could-get-boring-or-overwhelming/01-hero.jpg"
 importedFrom: wayback

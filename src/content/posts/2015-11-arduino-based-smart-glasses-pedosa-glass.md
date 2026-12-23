@@ -3,7 +3,7 @@ title: "Arduino-Based Smart Glasses by a 13-Year-Old - Jordan Fung's Pedosa Glas
 date: "2015-11-11T10:05:26.000Z"
 updated: "2015-11-11T10:05:55.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology", "open-source"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/arduino-based-smart-glasses-by-a-13-year-old-jordan-fungs-pedosa-glass-1448799426.html"
 heroImage: "/media/posts/2015-11-arduino-based-smart-glasses-pedosa-glass/01-hero.jpg"
 importedFrom: wayback

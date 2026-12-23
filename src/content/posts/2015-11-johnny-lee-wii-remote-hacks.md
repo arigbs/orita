@@ -3,7 +3,7 @@ title: "Johnny Lee: Free or cheap Wii Remote hacks | TED Talk | TED.com"
 date: "2015-11-26T20:49:33.000Z"
 updated: "2015-11-26T21:08:48.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology", "open-source"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/johnny-lee-free-or-cheap-wii-remote-hacks-ted-talk-tedcom-1478377110.html"
 importedFrom: wayback
 ---

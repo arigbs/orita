@@ -3,7 +3,7 @@ title: "If a Pool Guy can drive a Ferrari..."
 date: "2011-07-30T12:26:00.003+01:00"
 updated: "2011-07-30T13:41:29.325+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["design-culture", "urbanism"]
 sourceUrl: "https://designpages.blogspot.com/2011/07/if-pool-guy-can-drive-ferrari.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-1476553191007385682"

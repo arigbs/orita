@@ -3,7 +3,7 @@ title: "A Virtual Gallery (AVG)"
 date: "2016-08-09T09:11:41.000Z"
 updated: "2016-08-09T09:11:47.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology", "artistic-research", "architecture"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/a-virtual-gallery-avg-is-an-interactive-gallery-experience-conceived-t-1965194227.html"
 importedFrom: wayback
 ---

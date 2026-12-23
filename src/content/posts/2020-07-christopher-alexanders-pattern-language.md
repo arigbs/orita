@@ -3,7 +3,7 @@ title: "Christopher Alexander's Pattern Language finally comes full circle with 
 date: "2020-07-05T15:33:00.001+01:00"
 updated: "2020-07-05T15:33:34.540+01:00"
 collections: ["DesignPages", "te-ki-ina-lo-gist"]
-themes: []
+themes: ["architecture", "creative-technology", "open-source"]
 sourceUrl: "https://designpages.blogspot.com/2020/07/christopher-alexanders-pattern-language.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-8967387983090842"

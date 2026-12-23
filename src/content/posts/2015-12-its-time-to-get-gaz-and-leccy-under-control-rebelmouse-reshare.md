@@ -3,7 +3,7 @@ title: "It's time to get Gaz & Leccy under control Powered by RebelMouse"
 date: "2015-12-13T19:35:45.000Z"
 updated: "2015-12-13T19:38:37.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/its-time-to-get-gaz-leccy-under-control-powered-by-rebelmouse-1506924446.html"
 importedFrom: wayback
 ---

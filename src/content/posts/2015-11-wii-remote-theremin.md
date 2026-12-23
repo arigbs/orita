@@ -3,7 +3,7 @@ title: "Wii Remote theremin | TED Blog"
 date: "2015-11-27T07:50:13.000Z"
 updated: "2016-07-21T15:23:30.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology", "open-source"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/wii-remote-theremin-ted-blog-1479167739.html"
 heroImage: "/media/posts/2015-11-wii-remote-theremin/01-hero.jpg"
 importedFrom: wayback

@@ -3,7 +3,7 @@ title: "DesignPages issue#3:"
 date: "2013-02-08T18:45:00.003+01:00"
 updated: "2013-02-08T18:45:53.516+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["design-culture", "urbanism", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2013/02/designpages-issue3.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-7400101983678311577"

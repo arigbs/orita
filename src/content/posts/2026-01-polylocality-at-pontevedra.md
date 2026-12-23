@@ -2,7 +2,7 @@
 title: "Polylocality....at Pontevedra"
 date: "2026-01-06T12:00:00.000Z"
 collections: ["What if!"]
-themes: []
+themes: ["artistic-research", "urbanism", "cultural-memory"]
 sourceUrl: "https://www.metapunkt.org/stories-updates/polylocality-at-pontevedra"
 heroImage: "/media/posts/2026-01-polylocality-at-pontevedra/01-hero.jpg"
 importedFrom: metapunkt

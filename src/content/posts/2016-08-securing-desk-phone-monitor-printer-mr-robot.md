@@ -3,7 +3,7 @@ title: "You think about securing your laptop, but what about your desk phone, mo
 date: "2016-08-03T21:33:19.000Z"
 updated: "2016-08-03T21:35:03.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["tech-and-society"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/you-think-about-securing-your-laptop-but-what-about-your-desk-phone-mo-1957990760.html"
 importedFrom: wayback
 ---

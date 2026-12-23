@@ -3,7 +3,7 @@ title: "Goethe Institut Announces A Creative Call For Entries To Commemorate The
 date: "2012-03-08T09:57:00.000+01:00"
 updated: "2012-03-08T09:57:13.367+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["design-culture", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2012/03/goethe-institut-announces-creative-call.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-6454590747531895346"

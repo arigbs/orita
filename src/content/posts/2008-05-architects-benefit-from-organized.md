@@ -3,7 +3,7 @@ title: "Architects benefit from an organized society- Ben Eboh"
 date: "2008-05-25T11:14:00.003+01:00"
 updated: "2008-05-25T11:41:27.856+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["architecture", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2008/05/architects-benefit-from-organized.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-1351865377573545125"

@@ -3,7 +3,7 @@ title: "Overwatch Cinematic Trailers: Multi-level storytelling for gamers and no
 date: "2016-05-27T21:03:10.000Z"
 updated: "2016-05-28T10:36:51.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology", "design-culture"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/overwatch-mini-movie-all-cinematic-trailers-1080p-hd-1825064482.html"
 importedFrom: wayback
 ---

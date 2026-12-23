@@ -3,7 +3,7 @@ title: "Play a real-life FPS with just your phone!"
 date: "2016-07-23T07:35:57.000Z"
 updated: "2016-07-23T07:36:57.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/play-a-real-life-fps-with-just-your-phone-1939658916.html"
 importedFrom: wayback
 ---

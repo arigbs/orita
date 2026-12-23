@@ -3,7 +3,7 @@ title: "Self taught? What brand of coffee does he drink?"
 date: "2016-03-15T01:04:53.000Z"
 updated: "2016-03-15T01:05:58.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["design-culture", "tech-and-society"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/self-taught-what-brand-of-coffee-does-he-drink-1662576624.html"
 importedFrom: wayback
 ---

@@ -3,7 +3,7 @@ title: "RGB LED GLOBE - POV - 40 x 200 - YouTube"
 date: "2015-12-14T21:10:34.000Z"
 updated: "2016-07-21T15:26:09.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/rgb-led-globe-pov-40-x-200-youtube-1508585364.html"
 heroImage: "/media/posts/2015-12-rgb-led-globe-pov-40-x-200/01-hero.jpg"
 importedFrom: wayback

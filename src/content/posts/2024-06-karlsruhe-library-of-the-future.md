@@ -2,7 +2,7 @@
 title: "Karlsruhe — Library of the future"
 date: "2024-06-07T12:00:00.000Z"
 collections: ["What if!", "DesignPages", "te-ki-ina-lo-gist"]
-themes: []
+themes: ["ai", "speculative-futures", "urbanism"]
 sourceUrl: "https://www.metapunkt.org/stories-updates/karlsruhe-library-of-the-future"
 heroImage: "/media/posts/2024-06-karlsruhe-library-of-the-future/01-hero.jpg"
 importedFrom: metapunkt

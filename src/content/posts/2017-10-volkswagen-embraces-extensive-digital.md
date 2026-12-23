@@ -3,7 +3,7 @@ title: "Volkswagen embraces an extensive digital strategy"
 date: "2017-01-16T02:59:00.000-08:00"
 updated: "2017-10-08T03:00:22.094-07:00"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["design-culture", "tech-and-society"]
 sourceUrl: "https://te-ki-ina-lo-gist.blogspot.com/2017/10/volkswagen-embraces-extensive-digital.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-1092464278720742275.post-7488581416241125555"

@@ -3,7 +3,7 @@ title: "EARTH IN THE CITY"
 date: "2006-05-17T00:53:00.000+01:00"
 updated: "2006-05-17T00:59:10.420+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["architecture", "urbanism"]
 sourceUrl: "https://designpages.blogspot.com/2006/05/earth-in-city.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-114782395040083480"

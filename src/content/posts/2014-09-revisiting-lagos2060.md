@@ -3,7 +3,7 @@ title: "Revisiting LAGOS_2060"
 date: "2014-09-27T13:03:00.001+01:00"
 updated: "2014-09-27T13:09:50.950+01:00"
 collections: ["DesignPages", "What if!"]
-themes: []
+themes: ["speculative-futures", "urbanism", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2014/09/revisiting-lagos2060.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-4560840657012762287"

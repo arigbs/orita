@@ -3,7 +3,7 @@ title: "Note to self:Cool stuff to try out soon....."
 date: "2015-11-17T14:08:23.000Z"
 updated: "2015-11-17T14:10:04.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/note-to-selfcool-stuff-to-try-out-soon-1459977501.html"
 heroImage: "/media/posts/2015-11-note-to-self-cool-stuff-to-try-out-soon/01-hero.jpg"
 importedFrom: wayback

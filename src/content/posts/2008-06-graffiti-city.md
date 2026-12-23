@@ -3,7 +3,7 @@ title: "Graffiti City"
 date: "2008-06-13T21:29:00.008+01:00"
 updated: "2008-06-14T00:52:45.264+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["urbanism", "design-culture"]
 sourceUrl: "https://designpages.blogspot.com/2008/06/graffiti-city.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-1493863951354196143"

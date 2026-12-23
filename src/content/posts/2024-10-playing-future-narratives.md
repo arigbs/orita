@@ -2,7 +2,7 @@
 title: "Playing Future Narratives"
 date: "2024-10-15T12:00:00.000Z"
 collections: ["What if!", "te-ki-ina-lo-gist"]
-themes: []
+themes: ["ai", "speculative-futures", "artistic-research"]
 sourceUrl: "https://www.metapunkt.org/stories-updates/playing-future-narratives"
 heroImage: "/media/posts/2024-10-playing-future-narratives/01-hero.jpg"
 importedFrom: metapunkt

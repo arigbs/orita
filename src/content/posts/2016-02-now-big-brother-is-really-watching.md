@@ -3,7 +3,7 @@ title: "Now Big Brother is really watching?"
 date: "2016-02-20T18:14:10.000Z"
 updated: "2016-02-20T18:17:23.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["tech-and-society"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/now-big-brother-is-really-watching-1614648752.html"
 importedFrom: wayback
 ---

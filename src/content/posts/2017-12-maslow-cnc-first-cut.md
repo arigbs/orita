@@ -3,7 +3,7 @@ title: "Maslow CNC First Cut"
 date: "2017-12-30T14:59:00.000+01:00"
 updated: "2017-12-30T14:59:52.245+01:00"
 collections: ["DesignPages", "te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology", "open-source"]
 sourceUrl: "https://designpages.blogspot.com/2017/12/maslow-cnc-first-cut.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-8414936658385223127"

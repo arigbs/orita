@@ -3,7 +3,7 @@ title: "Ibadan... The Sleuth’s pilgrimage"
 date: "2009-09-27T03:08:00.000-07:00"
 updated: "2009-09-27T03:12:06.634-07:00"
 collections: ["DesignPages"]
-themes: ["Design"]
+themes: ["architecture", "urbanism"]
 sourceUrl: "https://theguardianlifemagazine.blogspot.com/2009/09/ibadan-sleuths-pilgrimage.html"
 importedFrom: guardianlife
 bloggerId: "tag:blogger.com,1999:blog-6799204901119924222.post-1467178677640273320"

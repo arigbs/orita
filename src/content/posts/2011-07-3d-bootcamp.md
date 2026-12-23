@@ -3,7 +3,7 @@ title: "3D BOOTCAMP"
 date: "2011-07-20T13:56:00.001+01:00"
 updated: "2011-07-20T14:00:57.136+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["creative-technology", "design-culture", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2011/07/3d-bootcamp.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-6325890405538841219"

@@ -3,7 +3,7 @@ title: "Impressive....nice form factor too."
 date: "2016-03-22T20:01:13.000Z"
 updated: "2016-03-22T20:04:46.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["design-culture"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/impressivenice-form-factor-too-1679498558.html"
 importedFrom: wayback
 ---

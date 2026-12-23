@@ -3,7 +3,7 @@ title: "Running along with Power Run!"
 date: "2016-07-21T15:15:11.000Z"
 updated: "2016-07-21T15:15:21.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/running-along-with-power-run-1935631120.html"
 heroImage: "/media/posts/2016-07-running-along-with-power-run/01-hero.jpg"
 importedFrom: wayback

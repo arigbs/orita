@@ -3,7 +3,7 @@ title: "Lagos is in a stranglehold"
 date: "2018-07-18T11:29:00.001+01:00"
 updated: "2018-07-18T11:40:49.201+01:00"
 collections: ["DesignPages", "te-ki-ina-lo-gist"]
-themes: []
+themes: ["urbanism", "lagos", "open-source"]
 sourceUrl: "https://designpages.blogspot.com/2018/07/lagos-is-in-stranglehold.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-2292762559391584031"

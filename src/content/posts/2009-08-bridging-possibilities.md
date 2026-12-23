@@ -3,7 +3,7 @@ title: "Bridging Possibilities"
 date: "2009-08-21T01:49:00.005+01:00"
 updated: "2009-08-21T02:03:19.764+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["architecture", "urbanism", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2009/08/bridging-possibilities.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-1150941554435014737"

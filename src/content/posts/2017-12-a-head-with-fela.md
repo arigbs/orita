@@ -3,7 +3,7 @@ title: "A-head with Fela"
 date: "2017-12-08T18:51:00.001+01:00"
 updated: "2017-12-08T18:51:49.212+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["cultural-memory", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2017/12/a-head-with-fela.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-4150646705948784193"

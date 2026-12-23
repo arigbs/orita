@@ -3,7 +3,7 @@ title: "DesignPages Issue 2 launches via digital downloads"
 date: "2011-12-22T21:45:00.000+01:00"
 updated: "2011-12-22T21:45:20.646+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["design-culture"]
 sourceUrl: "https://designpages.blogspot.com/2011/12/designpages-issue-2-launches-via.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-6576607592762507391"

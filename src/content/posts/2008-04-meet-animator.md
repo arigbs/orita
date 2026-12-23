@@ -3,7 +3,7 @@ title: "Meet the Animator."
 date: "2008-04-25T10:13:00.002+01:00"
 updated: "2008-05-03T15:12:09.015+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["creative-technology", "design-culture"]
 sourceUrl: "https://designpages.blogspot.com/2008/04/meet-animator.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-5503301979703000965"

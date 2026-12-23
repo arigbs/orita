@@ -3,7 +3,7 @@ title: "John and Jill Godwin…septuagenarian architects, still  married in love
 date: "2006-05-17T12:12:00.000+01:00"
 updated: "2006-05-17T12:27:16.320+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["architecture", "cultural-memory", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2006/05/john-and-jill-godwinseptuagenarian.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-114786523629642342"

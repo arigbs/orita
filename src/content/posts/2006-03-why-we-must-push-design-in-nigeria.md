@@ -3,7 +3,7 @@ title: "Why we must push Design in Nigeria."
 date: "2006-03-22T15:02:00.000+01:00"
 updated: "2006-04-05T21:01:49.906+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["design-culture"]
 sourceUrl: "https://designpages.blogspot.com/2006/03/why-we-must-push-design-in-nigeria.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-114303746804129591"

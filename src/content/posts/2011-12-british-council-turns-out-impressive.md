@@ -3,7 +3,7 @@ title: "British Council turns out an impressive Creative Industries Expo"
 date: "2011-12-22T21:23:00.000+01:00"
 updated: "2011-12-22T21:23:40.982+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["design-culture", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2011/12/british-council-turns-out-impressive.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-8430364824893356267"

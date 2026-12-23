@@ -3,7 +3,7 @@ title: "Invitation to ArtSpace RoundUp #3 this Saturday."
 date: "2012-06-20T14:34:00.001+01:00"
 updated: "2012-06-20T14:34:02.472+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["artistic-research", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2012/06/invitation-to-artspace-roundup-3-this.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-1407764961807963748"

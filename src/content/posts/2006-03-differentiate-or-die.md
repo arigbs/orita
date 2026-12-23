@@ -3,7 +3,7 @@ title: "‘Differentiate or Die’."
 date: "2006-03-22T04:47:00.000+01:00"
 updated: "2006-03-22T16:25:15.940+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["architecture", "design-culture"]
 sourceUrl: "https://designpages.blogspot.com/2006/03/differentiate-or-die.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-114303808240055915"

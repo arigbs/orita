@@ -3,7 +3,7 @@ title: "The hare and the tortoise: of real and perceived growth."
 date: "2010-02-11T17:01:00.004+01:00"
 updated: "2010-02-11T17:20:50.713+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["cultural-memory", "design-culture"]
 sourceUrl: "https://designpages.blogspot.com/2010/02/hare-and-tortoise-of-real-and-perceived.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-683863841508190594"

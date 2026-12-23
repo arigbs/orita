@@ -3,7 +3,7 @@ title: "Another lucid piece from Achille Mbembe, which resonates greatly with a 
 date: "2017-01-10T05:28:00.001-08:00"
 updated: "2017-01-10T05:28:04.379-08:00"
 collections: ["te-ki-ina-lo-gist"]
-themes: ["FacebookPages", "IFTTT"]
+themes: ["tech-and-society", "cultural-memory"]
 sourceUrl: "https://te-ki-ina-lo-gist.blogspot.com/2017/01/another-lucid-piece-from-achille-mbembe.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-1092464278720742275.post-1269064907289616857"

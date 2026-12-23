@@ -3,7 +3,7 @@ title: "Design doesn't need an enabling environment. - Patrick Koshoni."
 date: "2008-07-16T15:42:00.003+01:00"
 updated: "2008-07-16T15:54:53.696+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["architecture", "design-culture", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2008/07/design-doesnt-need-enabling-environment.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-4778545876590732519"

@@ -3,7 +3,7 @@ title: "Ten Design Lessons from Richard Branson."
 date: "2008-04-14T13:52:00.002+01:00"
 updated: "2008-04-14T14:00:54.911+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["design-culture"]
 sourceUrl: "https://designpages.blogspot.com/2008/04/ten-design-lessons-from-richard-branson.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-5213702686893033468"

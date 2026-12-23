@@ -3,7 +3,7 @@ title: "Invisibility remains their claim to fame."
 date: "2006-05-08T23:36:00.000+01:00"
 updated: "2006-05-08T23:53:24.890+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["design-culture", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2006/05/invisibility-remains-their-claim-to.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-114712880486754854"

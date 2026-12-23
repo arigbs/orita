@@ -3,7 +3,7 @@ title: "Reflecting on a Solar Reflector"
 date: "2017-10-08T09:03:00.001+01:00"
 updated: "2017-10-08T11:08:34.018+01:00"
 collections: ["DesignPages"]
-themes: ["design matters", "DesignPages musing"]
+themes: ["architecture"]
 sourceUrl: "https://designpages.blogspot.com/2017/10/this-makes-you-recall-couple-of-veteran.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-5530493768501920462"

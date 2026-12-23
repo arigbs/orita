@@ -3,7 +3,7 @@ title: "Disruption of the Automotive Industry (Johann Jungwirth Presentation)"
 date: "2016-08-08T20:40:59.000Z"
 updated: "2016-08-08T23:13:22.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["tech-and-society", "design-culture"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/heres-a-presentation-made-out-of-johann-jungwirths-article-on-the-disr-1964717863.html"
 importedFrom: wayback
 ---

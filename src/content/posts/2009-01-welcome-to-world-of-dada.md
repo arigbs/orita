@@ -3,7 +3,7 @@ title: "Welcome to the world of DADA"
 date: "2009-01-21T09:32:00.003+01:00"
 updated: "2009-01-21T09:50:55.759+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["design-culture", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2009/01/welcome-to-world-of-dada.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-2496514353016521074"

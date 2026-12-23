@@ -2,7 +2,7 @@
 title: "CA²RE..... about Trajectories"
 date: "2026-03-28T12:00:00.000Z"
 collections: ["What if!"]
-themes: []
+themes: ["artistic-research", "speculative-futures", "ai"]
 sourceUrl: "https://www.metapunkt.org/stories-updates/ca2re-about-trajectories"
 heroImage: "/media/posts/2026-03-ca2re-about-trajectories/01-hero.png"
 importedFrom: metapunkt

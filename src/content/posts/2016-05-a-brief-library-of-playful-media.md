@@ -3,7 +3,7 @@ title: "A Brief Library of Playful Media"
 date: "2016-05-28T11:59:54.000Z"
 updated: "2016-05-28T12:03:35.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/a-brief-library-of-playful-media-1826305748.html"
 heroImage: "/media/posts/2016-05-a-brief-library-of-playful-media/01-hero.jpg"
 importedFrom: wayback

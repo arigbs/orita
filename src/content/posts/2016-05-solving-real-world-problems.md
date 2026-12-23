@@ -3,7 +3,7 @@ title: "Solving real world problems"
 date: "2016-05-21T09:17:44.000Z"
 updated: "2016-05-28T11:37:29.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["tech-and-society"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/hans-ndemo-1811263050.html"
 importedFrom: wayback
 ---

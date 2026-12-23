@@ -3,7 +3,7 @@ title: "RGB Globe"
 date: "2015-12-14T22:32:21.000Z"
 updated: "2016-07-21T15:25:03.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/rgb-globe-1508704152.html"
 heroImage: "/media/posts/2015-12-rgb-globe/01-hero.jpg"
 importedFrom: wayback

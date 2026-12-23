@@ -3,7 +3,7 @@ title: "The Cape Town Journal"
 date: "2008-05-20T06:14:00.003+01:00"
 updated: "2008-05-20T06:50:32.156+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["urbanism", "design-culture"]
 sourceUrl: "https://designpages.blogspot.com/2008/05/cape-town-journal.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-2454447077763250267"

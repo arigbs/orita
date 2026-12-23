@@ -3,7 +3,7 @@ title: "Creative Technologist?"
 date: "2016-05-28T10:29:09.000Z"
 updated: "2016-05-28T10:33:32.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology", "design-culture"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/what-is-a-creative-technologist-v30-1447908595.html"
 heroImage: "/media/posts/2016-05-creative-technologist/01-hero.jpg"
 importedFrom: wayback

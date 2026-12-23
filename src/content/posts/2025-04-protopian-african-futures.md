@@ -2,7 +2,7 @@
 title: "Protopian African Futures"
 date: "2025-04-15T12:00:00.000Z"
 collections: ["What if!", "DesignPages"]
-themes: []
+themes: ["architecture", "speculative-futures", "cultural-memory"]
 sourceUrl: "https://www.metapunkt.org/stories-updates/protopian-african-futures"
 heroImage: "/media/posts/2025-04-protopian-african-futures/01-hero.jpg"
 importedFrom: metapunkt

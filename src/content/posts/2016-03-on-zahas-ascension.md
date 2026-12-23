@@ -3,7 +3,7 @@ title: "On Zaha’s Ascension"
 date: "2016-03-31T22:21:00.000+01:00"
 updated: "2016-04-25T04:16:27.085+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["architecture"]
 sourceUrl: "https://designpages.blogspot.com/2016/03/on-zahas-ascension.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-4700127828554789888"

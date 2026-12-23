@@ -3,7 +3,7 @@ title: "It's time to get Gaz & Leccy under control"
 date: "2015-12-13T19:01:20.000Z"
 updated: "2015-12-13T19:34:47.000Z"
 collections: ["te-ki-ina-lo-gist"]
-themes: []
+themes: ["creative-technology"]
 sourceUrl: "http://www.te-ki-ina-lo-gist.com/its-time-to-get-gaz-leccy-under-control-1506896876.html"
 heroImage: "/media/posts/2015-12-its-time-to-get-gaz-and-leccy-under-control/01-hero.jpg"
 importedFrom: wayback

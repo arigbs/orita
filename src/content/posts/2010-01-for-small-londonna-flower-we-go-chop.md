@@ -3,7 +3,7 @@ title: "For ‘small London’...na flower we go chop?"
 date: "2010-01-27T18:50:00.003+01:00"
 updated: "2010-01-27T20:22:02.042+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["urbanism", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2010/01/for-small-londonna-flower-we-go-chop.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-1212175339280582035"

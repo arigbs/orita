@@ -3,7 +3,7 @@ title: "ArtSpace RoundUp #4: Virtual Reality "
 date: "2012-09-09T09:57:00.000+01:00"
 updated: "2012-09-09T09:57:17.850+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["artistic-research", "creative-technology", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2012/09/artspace-roundup-4-virtual-reality.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-8589347179004648938"

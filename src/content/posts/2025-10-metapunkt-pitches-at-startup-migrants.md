@@ -2,7 +2,7 @@
 title: "Metapunkt pitches at Startup Migrants"
 date: "2025-10-19T12:00:00.000Z"
 collections: ["What if!"]
-themes: []
+themes: ["ai", "speculative-futures", "tech-and-society"]
 sourceUrl: "https://www.metapunkt.org/stories-updates/metapunkt-pitches-at-startup-migrants"
 heroImage: "/media/posts/2025-10-metapunkt-pitches-at-startup-migrants/01-hero.png"
 importedFrom: metapunkt

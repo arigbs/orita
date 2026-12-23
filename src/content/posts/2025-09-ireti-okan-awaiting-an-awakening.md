@@ -2,7 +2,7 @@
 title: "Ìrètí Ọkàn: Awaiting An Awakening"
 date: "2025-09-05T12:00:00.000Z"
 collections: ["What if!"]
-themes: []
+themes: ["artistic-research", "speculative-futures", "cultural-memory"]
 sourceUrl: "https://www.metapunkt.org/stories-updates/ireti-okan-awaiting-an-awakening"
 heroImage: "/media/posts/2025-09-ireti-okan-awaiting-an-awakening/01-hero.jpg"
 importedFrom: metapunkt

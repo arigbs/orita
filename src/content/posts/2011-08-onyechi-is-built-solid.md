@@ -3,7 +3,7 @@ title: "Onyechi is built solid."
 date: "2011-08-17T23:40:00.001+01:00"
 updated: "2011-08-17T23:40:45.969+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["creative-technology", "design-culture"]
 sourceUrl: "https://designpages.blogspot.com/2011/08/onyechi-is-built-solid.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-7852602723871536058"

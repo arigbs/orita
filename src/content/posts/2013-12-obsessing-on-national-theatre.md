@@ -3,7 +3,7 @@ title: "Obsessing over the National Theatre"
 date: "2013-12-25T03:09:00.001+01:00"
 updated: "2013-12-25T03:21:12.762+01:00"
 collections: ["DesignPages"]
-themes: []
+themes: ["architecture", "artistic-research", "lagos"]
 sourceUrl: "https://designpages.blogspot.com/2013/12/obsessing-on-national-theatre.html"
 importedFrom: blogger
 bloggerId: "tag:blogger.com,1999:blog-23639920.post-2945625454641344028"
