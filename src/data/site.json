@@ -1,7 +1,7 @@
 {
   "title": "Oríta",
-  "meaning": "Yoruba for crossroads — a meeting point",
-  "tagline": "A crossroads of design, technology and speculation",
+  "meaning": ".... a meeting point",
+  "tagline": "At the crossroads of design, technology, speculation",
   "description": "Oríta is the publishing home of Ayodele Arigbabu: DesignPages, te-ki-ina-lo-gist, What if! and occasional musings, meeting at one crossroads.",
   "author": "Ayodele Arigbabu",
   "links": {
@@ -23,15 +23,15 @@
       "name": "DesignPages",
       "slug": "designpages",
       "color": "#8C4A2F",
-      "kicker": "Architecture · Urbanism · Spatial design",
-      "intro": "Architecture, urbanism and spatial design — from the DesignPages archive (2006 onward) to LAGOS_2060 and the cities still to be imagined."
+      "kicker": "Design. Architecture · Urbanism ",
+      "intro": "Design, architecture, urbanism  — from the DesignPages archive (2006 onward) and beyond."
     },
     {
       "name": "te-ki-ina-lo-gist",
       "slug": "te-ki-ina-lo-gist",
       "color": "#2B5B64",
       "kicker": "AI · Creative tech · Open tools",
-      "intro": "Notes from the workbench of a creative technologist: AI, creative technology, Godot, and open-source tooling."
+      "intro": "Creative technology notes from the workbench and the field: AI, creative technology, and open-source tooling."
     },
     {
       "name": "What if!",
