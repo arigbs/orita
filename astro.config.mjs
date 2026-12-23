@@ -9,6 +9,7 @@ import rehypeRaw from 'rehype-raw';
 import { SITE } from './src/config.ts';
 import rehypeBasePath from './src/lib/rehype-base-path.mjs';
 import rehypeArchiveMedia from './src/lib/rehype-archive-media.mjs';
+import rehypeInlineFigures from './src/lib/rehype-inline-figures.mjs';
 
 export default defineConfig({
   site: SITE.url,
@@ -21,7 +22,7 @@ export default defineConfig({
     // (scripts/verify-blogger-import.mjs checks the same pipeline).
     processor: unified({
       remarkPlugins: [remarkMath],
-      rehypePlugins: [rehypeRaw, rehypeKatex, rehypeArchiveMedia, [rehypeBasePath, { base: SITE.base }]],
+      rehypePlugins: [rehypeRaw, rehypeKatex, rehypeArchiveMedia, rehypeInlineFigures, [rehypeBasePath, { base: SITE.base }]],
       smartypants: false,
     }),
     shikiConfig: { theme: 'github-light', wrap: false },

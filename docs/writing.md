@@ -58,3 +58,10 @@ Every post gets plain share links (X, LinkedIn, Facebook), Copy link, the native
 - `/cards/instagram/<slug>.png` (1080×1350, linked as “Download card (PNG)”)
 
 No API keys, OAuth apps or tracking scripts are required.
+
+## Inline image captions & sizing (Pages CMS & Markdown)
+
+Inside any post body, standalone images automatically upgrade to styled `<figure>` blocks:
+
+- **Caption:** add an image title (`![alt](/media/posts/slug/pic.jpg "Your caption")`) **or** put an *italic* line immediately underneath the image in the Pages CMS editor.
+- **Size:** add `#small` (50% width), `#medium` (75% width), or `#wide` (breaks out wider than the text column) to the image's alt text, title, or URL fragment — for example `![Lubi board #wide](/media/posts/slug/pic.jpg)` or `![alt](/media/posts/slug/pic.jpg#small)`.

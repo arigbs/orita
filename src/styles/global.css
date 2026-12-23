@@ -136,6 +136,11 @@ img { max-width: 100%; height: auto; }
 .prose figure { margin: 2em 0; }
 .prose figure img { margin: 0 auto; }
 .prose figure.wide { margin-left: calc(-1 * min(8vw, 120px)); margin-right: calc(-1 * min(8vw, 120px)); }
+.prose figure.wide img { width: 100%; }
+.prose figure.img-medium { max-width: 75%; margin-left: auto; margin-right: auto; }
+.prose figure.img-small { max-width: 50%; margin-left: auto; margin-right: auto; }
+.prose figure.img-medium img, .prose figure.img-small img { width: 100%; }
+@media (max-width: 640px) { .prose figure.img-small { max-width: 85%; } .prose figure.img-medium { max-width: 100%; } }
 .prose figcaption, .hero figcaption, .media figcaption { font-family: var(--ui); font-size: 0.82rem; color: var(--muted); margin-top: 0.6em; line-height: 1.45; text-align: left; border-left: 2px solid var(--rule); padding-left: 0.7em; }
 .img-unavailable { display: block; margin: 1.4em 0; padding: 0.9em 1em; background: var(--linen); border: 1px dashed var(--rule); font-family: var(--mono); font-size: 0.76rem; color: var(--muted); text-align: center; }
 .gallery { display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr)); gap: 0.8rem; margin: 2em 0; }
