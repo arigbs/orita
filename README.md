@@ -1,6 +1,6 @@
 # Oríta
 
-*Oríta* is Yoruba for **crossroads — a meeting point**. This repository is Ayodele Arigbabu's portable static publishing platform, built with [Astro](https://astro.build) into plain HTML.
+*Oríta* is Yoruba for **crossroads — a meeting point**. This repository is a portable static publishing platform for Ayodele Arigbabu's writing covering design, architecture, creative technology and artistic research, built with [Astro](https://astro.build) into plain HTML. The platform also archives his past writing on design for The Guardian Life magazine, his early blogging on creative technology and will grow from there with new posts and musings on those subjects.
 
 **Live site:** https://arigbs.github.io/orita/
 
