@@ -72,3 +72,8 @@ document.querySelectorAll<HTMLButtonElement>('[data-web-share]').forEach((btn) =
     navigator.share({ title: btn.dataset.title, url: btn.dataset.url }).catch(() => {});
   });
 });
+
+// Print / Save as PDF
+document.querySelectorAll<HTMLButtonElement>('[data-print-post]').forEach((btn) => {
+  btn.addEventListener('click', () => window.print());
+});

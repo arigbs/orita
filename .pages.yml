@@ -63,6 +63,10 @@ content:
       - name: heroCaption
         label: Hero caption
         type: string
+      - name: cardImage
+        label: Card image
+        type: image
+        description: Optional image for social/OG share cards. Defaults to the hero image or first image in the post.
       - name: draft
         label: Draft
         type: boolean

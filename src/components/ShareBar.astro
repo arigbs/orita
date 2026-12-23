@@ -17,6 +17,7 @@ const links = [
     {links.map((l) => <a class="btn" href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a>)}
     <button class="btn" type="button" data-copy-link={pageUrl}>Copy link</button>
     <button class="btn" type="button" data-web-share data-title={title} data-url={pageUrl} hidden>Share…</button>
-    <a class="btn btn-accent" href={cardHref} download={cardName}>Download card (PNG)</a>
+    <a class="btn btn-accent" href={cardHref} download={cardName}>Social card (PNG)</a>
+    <button class="btn" type="button" data-print-post>Print / Save PDF</button>
   </div>
 </section>

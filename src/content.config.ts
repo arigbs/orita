@@ -16,6 +16,7 @@ const posts = defineCollection({
     sourceUrl: z.string().url().optional(),
     heroImage: z.string().optional(),
     heroCaption: z.string().optional(),
+    cardImage: z.string().optional(),
     // provenance written by scripts/import-blogger.mjs
     importedFrom: z.string().optional(),
     bloggerId: z.string().optional(),

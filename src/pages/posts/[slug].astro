@@ -60,6 +60,9 @@ const archiveName = post.data.importedFrom === 'blogger' && coll ? coll.name + '
         Archived from {archiveName}. Originally published at <a href={post.data.sourceUrl}>{post.data.sourceUrl.replace(/^https?:\/\//, '')}</a>.
       </p>
     )}
+    <p class="print-colophon mono" data-pagefind-ignore>
+      {SITE.title} — {pageUrl}
+    </p>
     <div data-pagefind-ignore>
       <ShareBar title={post.data.title || SITE.title} pageUrl={pageUrl} cardHref={url('/cards/instagram/' + post.id + '.png')} cardName={'orita-' + post.id + '.png'} />
       <nav class="prevnext" aria-label="More posts">

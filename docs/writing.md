@@ -52,10 +52,12 @@ import Gallery from '../../components/Gallery.astro';
 
 ## Sharing (zero credentials)
 
-Every post gets plain share links (X, LinkedIn, Facebook), Copy link, the native browser Share button where supported, full Open Graph / Twitter Card tags, and two build-time PNG cards:
+Every post gets plain share links (X, LinkedIn, Facebook), Copy link, the native browser Share button where supported, **Print / Save PDF** (for downloading the full piece in a clean broadsheet print layout), full Open Graph / Twitter Card tags, and two build-time PNG cards:
 
 - `/cards/og/<slug>.png` (1200×630)
-- `/cards/instagram/<slug>.png` (1080×1350, linked as “Download card (PNG)”)
+- `/cards/instagram/<slug>.png` (1080×1350, linked as “Social card (PNG)”, stamped with the post's exact URL)
+
+Both cards automatically include an image when the post has one, using this priority: `cardImage` (“Card image” in Pages CMS) → `heroImage` → the first local image in the post body → clean typographic layout for text-only posts.
 
 No API keys, OAuth apps or tracking scripts are required.
 
