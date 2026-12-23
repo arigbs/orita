@@ -2,7 +2,7 @@
 title: "Shrine Architecture meets Science Fiction."
 date: "2006-03-22T13:21:00.000+01:00"
 updated: "2006-03-22T14:33:21.773+01:00"
-collections: ["DesignPages"]
+collections: ["DesignPages", "What if!"]
 themes: []
 sourceUrl: "https://designpages.blogspot.com/2006/03/shrine-architecture-meets-science.html"
 importedFrom: blogger

@@ -2,7 +2,7 @@
 title: "Godot's growing relevance for open source tooling and future potential for the AEC industry."
 date: "2021-04-18T01:29:00.000-07:00"
 updated: "2021-04-18T01:29:26.792-07:00"
-collections: ["te-ki-ina-lo-gist"]
+collections: ["te-ki-ina-lo-gist", "DesignPages"]
 themes: []
 sourceUrl: "https://te-ki-ina-lo-gist.blogspot.com/2021/04/godots-growing-relevance-for-open.html"
 importedFrom: blogger

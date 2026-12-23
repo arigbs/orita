@@ -2,7 +2,7 @@
 title: "Christopher Alexander's Pattern Language finally comes full circle with Bruno Postle's Homemaker."
 date: "2020-07-05T15:33:00.001+01:00"
 updated: "2020-07-05T15:33:34.540+01:00"
-collections: ["DesignPages"]
+collections: ["DesignPages", "te-ki-ina-lo-gist"]
 themes: []
 sourceUrl: "https://designpages.blogspot.com/2020/07/christopher-alexanders-pattern-language.html"
 importedFrom: blogger

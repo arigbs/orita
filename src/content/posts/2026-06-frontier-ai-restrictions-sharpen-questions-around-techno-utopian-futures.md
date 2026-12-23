@@ -1,7 +1,7 @@
 ---
 title: "Frontier AI restrictions sharpen questions around techno-utopian futures"
 date: "2026-06-30T12:00:00.000Z"
-collections: ["What if!"]
+collections: ["What if!", "te-ki-ina-lo-gist"]
 themes: []
 sourceUrl: "https://www.metapunkt.org/stories-updates"
 heroImage: "/media/posts/2026-06-frontier-ai-restrictions-sharpen-questions-around-techno-utopian-futures/01-hero.png"
