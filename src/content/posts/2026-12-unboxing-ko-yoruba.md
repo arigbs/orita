@@ -4,10 +4,11 @@ date: 2026-12-26T13:06:00+01:00
 summary: >-
   Kọ́ Yorùbá is a gift for children (and adults) learning Yoruba, especially
   those who understand it but hesitate to speak. Built with generative AI, the
-  app uses spaced repetition and NaijaML audio to teach 1,000 words and phrases
-  across five themes. The next goal is to let learners combine familiar
-  expressions into short sentences and hear them spoken. It’s now available
-  online and as a webapp and as a downloadable HTML file.
+  app uses spaced repetition and audio clips generated with the NaijaML text to
+  speech model to teach 1,000 words and phrases across five thematic groupings.
+  The next goal is to let learners combine familiar expressions into short
+  sentences and hear them spoken. It’s now available online as a webapp and as a
+  downloadable HTML file.
 collections:
   - te-ki-ina-lo-gist
 heroImage: /media/posts/ko-yoruba-unboxed.png
