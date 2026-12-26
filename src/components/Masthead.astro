@@ -7,6 +7,7 @@ const items = [
   ...COLLECTIONS.map((c) => ({ label: c.name, href: '/collections/' + c.slug + '/', color: c.color })),
   { label: 'Themes', href: '/themes/' },
   { label: 'About', href: '/about/' },
+  { label: 'Apps', href: '/apps/' },
 ];
 const isActive = (href: string) => {
   const full = url(href);

@@ -4,6 +4,15 @@
 
 **Live site:** https://arigbs.github.io/orita/
 
+## Apps
+
+Static apps live under `public/apps/`, so they publish beside the blog without sharing its routes.
+
+- **Apps index:** https://arigbs.github.io/orita/apps/
+- **Kọ́ Yorùbá:** https://arigbs.github.io/orita/apps/ko-yoruba/
+
+Kọ́ Yorùbá source: https://github.com/arigbs/ko-yoruba
+
 ## Collections
 
 - **DesignPages** — architecture, design and urbanism writing

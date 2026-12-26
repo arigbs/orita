@@ -15,6 +15,7 @@ const rel = (f) => '/' + path.relative(DIST, f).split(path.sep).join('/');
 const posts = fs.readdirSync(path.join(DIST, 'posts'));
 for (const p of posts) { nonEmpty('posts/' + p + '/index.html'); nonEmpty('cards/og/' + p + '.png'); nonEmpty('cards/instagram/' + p + '.png'); }
 for (const p of ['index.html', 'about/index.html', 'search/index.html', 'themes/index.html', '404.html', 'rss.xml', 'og-default.png',
+ 'apps/index.html', 'apps/ko-yoruba/index.html', 'apps/ko-yoruba/app.js', 'apps/ko-yoruba/assets/inventory.js',
   'collections/designpages/index.html', 'collections/te-ki-ina-lo-gist/index.html', 'collections/what-if/index.html',
   'collections/designpages/rss.xml', 'collections/te-ki-ina-lo-gist/rss.xml', 'collections/what-if/rss.xml',
   'pagefind/pagefind.js', 'pagefind/pagefind-ui.js', 'pagefind/pagefind-ui.css', 'pagefind/pagefind-entry.json', 'sitemap-index.xml']) nonEmpty(p);

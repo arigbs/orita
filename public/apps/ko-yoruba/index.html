@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kọ́ Yorùbá</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="orita-link" href="https://arigbs.github.io/orita/" target="_blank" rel="noopener noreferrer">Oríta</a>
+    <div class="app-identity">
+      <p class="app-name">Kọ́ Yorùbá</p>
+      <p class="app-version" data-app-version>v.0.0.0.1</p>
+    </div>
+    <button
+      class="menu-button"
+      id="menuButton"
+      type="button"
+      aria-label="Menu"
+      aria-expanded="false"
+      aria-controls="menu"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <aside class="menu" id="menu" hidden>
+      <div class="menu-heading">
+        <h2 class="menu-title">Kọ́ Yorùbá</h2>
+        <p class="app-version" data-app-version>v.0.0.0.1</p>
+      </div>
+
+      <div class="menu-tabs" role="tablist" aria-label="Menu sections">
+        <button class="menu-tab current" id="tabPractice" type="button" role="tab" aria-selected="true" aria-controls="panelPractice">Practice</button>
+        <button class="menu-tab" id="tabSearch" type="button" role="tab" aria-selected="false" aria-controls="panelSearch">Search</button>
+        <button class="menu-tab" id="tabAbout" type="button" role="tab" aria-selected="false" aria-controls="panelAbout">About</button>
+      </div>
+
+      <section class="menu-panel" id="panelPractice" role="tabpanel" aria-labelledby="tabPractice">
+        <label class="menu-label" for="practiceSelect">Practice</label>
+        <select class="menu-select" id="practiceSelect"></select>
+
+        <label class="menu-label" for="volumeRange">Volume</label>
+        <input class="menu-range" id="volumeRange" type="range" min="0" max="100" value="100" />
+
+        <label class="menu-check">
+          <input id="wordbarToggle" type="checkbox" checked />
+          Show word bar
+        </label>
+      </section>
+
+      <section class="menu-panel" id="panelSearch" role="tabpanel" aria-labelledby="tabSearch" hidden>
+        <label class="menu-label" for="searchInput">Search Yorùbá or English</label>
+        <input
+          class="menu-search"
+          id="searchInput"
+          type="search"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="èmi, emi, or I"
+        />
+        <p class="menu-note" id="searchNote">Tone marks are optional. Click a result to hear it.</p>
+        <div class="search-results" id="searchResults"></div>
+      </section>
+
+      <section class="menu-panel" id="panelAbout" role="tabpanel" aria-labelledby="tabAbout" hidden>
+        <p>A practice app for 1,000 Yorùbá words and short phrases, each with its meaning in English and audio playback in Yoruba.</p>
+        <p>Click Play to hear a word. Hold Play for the next word. Use the word bar to move through the five groups.</p>
+        <p>Search in Yorùbá if you know the spelling and want the pronunciation. Search in English to find the nearest words in this list.</p>
+      </section>
+
+      <div class="menu-brand">
+        <img class="menu-logo" src="assets/dadalogo.jpeg" alt="dada logo" />
+        <span>@dada_universe</span>
+      </div>
+    </aside>
+
+    <main class="stage">
+      <p class="progress" id="progress">1 / 1000</p>
+      <p class="cluster" id="cluster"></p>
+      <h1 class="yoruba" id="yoruba">…</h1>
+      <p class="english" id="english"></p>
+      <button class="action" id="action" type="button">Play</button>
+      <p class="hint">Click to hear the word. Hold for the next word.</p>
+    </main>
+
+    <footer class="brand">
+      <img class="brand-logo" src="assets/dadalogo.jpeg" alt="dada logo" />
+      <span class="brand-handle">@dada_universe</span>
+    </footer>
+
+    <footer class="wordbar" id="wordbar">
+      <div class="wordbar-groups" id="wordbarGroups"></div>
+      <input
+        class="wordbar-range"
+        id="wordRange"
+        type="range"
+        min="1"
+        max="1000"
+        value="1"
+        aria-label="Word number"
+      />
+      <div class="wordbar-ends">
+        <span>1</span>
+        <span id="wordbarNow">1</span>
+        <span>1000</span>
+      </div>
+    </footer>
+
+    <audio id="player" preload="auto"></audio>
+    <script src="version.js"></script>
+    <script src="assets/inventory.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

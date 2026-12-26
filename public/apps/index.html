@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Apps — Oríta</title>
+    <meta
+      name="description"
+      content="Small apps published beside the Oríta writing archive."
+    />
+    <style>
+      :root {
+        --paper: #f5f1e8;
+        --ink: #1a1917;
+        --muted: #5e5a52;
+        --rule: #d5cec0;
+        --laterite: #b4432c;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: Georgia, "Times New Roman", serif;
+        line-height: 1.55;
+      }
+      main {
+        max-width: 42rem;
+        margin: 0 auto;
+        padding: 2.4rem 1.2rem 3rem;
+      }
+      a { color: inherit; }
+      a:hover { color: var(--laterite); }
+      .kicker {
+        margin: 0 0 0.6rem;
+        color: var(--muted);
+        font-family: ui-monospace, Consolas, monospace;
+        font-size: 0.78rem;
+        letter-spacing: 0.04em;
+      }
+      h1 {
+        margin: 0 0 0.6rem;
+        font-size: 2.2rem;
+        font-weight: 500;
+      }
+      .deck { margin: 0 0 1.8rem; color: var(--muted); }
+      .app {
+        display: block;
+        padding: 1rem 0;
+        border-top: 1px solid var(--rule);
+        text-decoration: none;
+      }
+      .app strong { display: block; font-size: 1.25rem; }
+      .app .version {
+        display: block;
+        margin: 0.15rem 0 0.2rem;
+        color: var(--muted);
+        font-family: ui-monospace, Consolas, monospace;
+        font-size: 0.78rem;
+      }
+      .app span { color: var(--muted); }
+      .back { margin-top: 2rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="kicker"><a href="/orita/">Oríta</a> · Apps</p>
+      <h1>Apps</h1>
+      <p class="deck">Small tools that sit beside the writing archive, each in its own folder.</p>
+      <a class="app" href="/orita/apps/ko-yoruba/">
+        <strong>Kọ́ Yorùbá</strong>
+        <span class="version">v.0.0.0.1</span>
+        <span>Practise 1,000 Yorùbá words, with English meanings and audio playback in Yoruba.</span>
+      </a>
+      <p class="back"><a href="/orita/">Back to Oríta</a></p>
+    </main>
+  </body>
+</html>
