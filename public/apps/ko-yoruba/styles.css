@@ -276,6 +276,10 @@ body.wordbar-on .brand {
   line-height: 1.4;
 }
 
+.menu-panel a {
+  color: #000000;
+}
+
 .stage {
   min-height: 100%;
   display: flex;
