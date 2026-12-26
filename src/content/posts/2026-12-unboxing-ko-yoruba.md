@@ -11,7 +11,7 @@ summary: >-
   downloadable HTML file.
 collections:
   - te-ki-ina-lo-gist
-heroImage: /media/posts/ko-yoruba-unboxed.png
+heroImage: /media/posts/ko-yoruba-unboxed_1.png
 heroCaption: Kọ́ Yorùbá! Unbox a new language learning experience!
 draft: false
 comments: true
