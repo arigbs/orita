@@ -73,6 +73,37 @@
         <span>Practise 1,000 Yorùbá words, with English meanings and audio playback in Yoruba.</span>
       </a>
       <p class="back"><a href="/orita/">Back to Oríta</a></p>
+      <p class="back"><a href="/orita/about/#visits">Visit counts</a></p>
     </main>
+    <script>
+      window.goatcounter = { no_onload: true };
+    </script>
+    <script
+      data-goatcounter="https://orita.goatcounter.com/count"
+      async
+      src="https://gc.zgo.at/count.js"
+    ></script>
+    <script>
+      const continued = () => {
+        try { return localStorage.getItem('orita_visits_ok') === 't'; } catch { return false; }
+      };
+      const skipped = () => {
+        try { return localStorage.getItem('skipgc') === 't'; } catch { return false; }
+      };
+      const countVisitIfAllowed = () => {
+        if (skipped() || !continued()) return;
+        const send = () => {
+          if (!window.goatcounter || typeof window.goatcounter.count !== 'function') return false;
+          window.goatcounter.count();
+          return true;
+        };
+        if (send()) return;
+        const timer = window.setInterval(() => {
+          if (send()) window.clearInterval(timer);
+        }, 50);
+        window.setTimeout(() => window.clearInterval(timer), 5000);
+      };
+      countVisitIfAllowed();
+    </script>
   </body>
 </html>

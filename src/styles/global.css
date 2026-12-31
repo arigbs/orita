@@ -129,6 +129,44 @@ img { max-width: 100%; height: auto; }
 .prose h3 { font-size: 1.4rem; font-weight: 600; }
 .prose h4 { font-size: 1.15rem; font-weight: 700; }
 .prose a { text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent); }
+.visit-opt-status { color: var(--muted); text-align: center; }
+.visit-opt-block { text-align: center; }
+.visit-opt {
+  font-family: var(--ui);
+  font-size: 0.92rem;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  padding: 0.45rem 0.8rem;
+  cursor: pointer;
+}
+.visit-opt:hover { border-color: var(--accent); color: var(--accent); }
+.visit-counts-home { margin: 2.4rem 0 1rem; padding-top: 1.2rem; border-top: 1px solid var(--rule); }
+.visit-counts-home h2 { font-family: var(--display); font-size: 1.8rem; margin: 0 0 0.8rem; }
+.visit-popup {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.2rem;
+  background: rgba(26, 25, 23, 0.18);
+}
+.visit-popup[hidden] { display: none; }
+.visit-popup-card {
+  width: min(38rem, 100%);
+  max-height: calc(100% - 1.5rem);
+  overflow: auto;
+  padding: 1.3rem 1.3rem 1.1rem;
+  border: 1px solid var(--ink);
+  background: rgba(245, 241, 232, 0.92);
+  color: var(--ink);
+}
+.visit-popup-title { font-family: var(--display); font-size: 1.8rem; margin: 0 0 0.8rem; text-align: center; }
+.visit-popup-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; }
+.visit-opt-continue { background: var(--ink); color: var(--paper); }
+.visit-opt-continue:hover { color: var(--paper); border-color: var(--accent); }
 .prose blockquote { margin: 1.6em 0; padding: 0.2em 0 0.2em 1.3em; border-left: 3px solid var(--accent); font-family: var(--display); font-size: 1.22rem; font-style: italic; color: #34312c; }
 .prose ul, .prose ol { padding-left: 1.4em; margin: 0 0 1.15em; }
 .prose li { margin: 0.3em 0; }

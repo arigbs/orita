@@ -184,6 +184,18 @@ content:
                 label: URL
                 type: string
                 required: true
+          - name: issues
+            label: GitHub issues
+            type: object
+            fields:
+              - name: label
+                label: Label
+                type: string
+                required: true
+              - name: href
+                label: URL
+                type: string
+                required: true
       - name: collections
         label: Collections
         type: object

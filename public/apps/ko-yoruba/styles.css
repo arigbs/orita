@@ -96,6 +96,7 @@ body.wordbar-on .brand {
 .menu-range:focus-visible,
 .menu-search:focus-visible,
 .menu-tab:focus-visible,
+.visit-opt:focus-visible,
 .search-result:focus-visible,
 .wordbar-range:focus-visible,
 .wordbar-group:focus-visible,
@@ -276,8 +277,97 @@ body.wordbar-on .brand {
   line-height: 1.4;
 }
 
+.menu-subhead {
+  margin: 18px 0 10px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
 .menu-panel a {
   color: #000000;
+}
+
+.menu-panel code {
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.visit-opt-status {
+  font-weight: 600;
+  text-align: center;
+}
+
+.visit-opt-block {
+  text-align: center;
+}
+
+.visit-opt-block p {
+  text-align: center;
+}
+
+.visit-opt {
+  min-height: 38px;
+  padding: 6px 12px;
+  border: 2px solid #000000;
+  background: #ffffff;
+  color: #000000;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.visit-popup {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.visit-popup[hidden] {
+  display: none;
+}
+
+.visit-popup-card {
+  width: min(520px, 100%);
+  max-height: calc(100% - 24px);
+  overflow: auto;
+  padding: 22px 22px 18px;
+  border: 2px solid #000000;
+  background: rgba(255, 255, 255, 0.92);
+  color: #000000;
+}
+
+.visit-popup-title {
+  margin: 0 0 12px;
+  font-size: 22px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.visit-notice p {
+  margin: 0 0 12px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.visit-notice a {
+  color: #000000;
+}
+
+.visit-popup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.visit-opt-continue {
+  background: #000000;
+  color: #ffffff;
 }
 
 .stage {

@@ -3,6 +3,7 @@ const STORE_INDEX = "ko_yoruba_index";
 const STORE_VOLUME = "ko_yoruba_volume";
 const STORE_PRACTICE = "ko_yoruba_practice";
 const STORE_WORDBAR = "ko_yoruba_wordbar";
+const STORE_VISITS_OK = "orita_visits_ok";
 
 const ENGLISH_ALIASES = {
   airplane: "aeroplane",
@@ -69,6 +70,14 @@ const panelAbout = document.getElementById("panelAbout");
 const searchInput = document.getElementById("searchInput");
 const searchNote = document.getElementById("searchNote");
 const searchResults = document.getElementById("searchResults");
+const visitOptStatus = document.getElementById("visitOptStatus");
+const visitOptToggle = document.getElementById("visitOptToggle");
+const visitNoticeAbout = document.getElementById("visitNoticeAbout");
+const visitNoticePopup = document.getElementById("visitNoticePopup");
+const visitNoticeTemplate = document.getElementById("visitNoticeTemplate");
+const visitPopup = document.getElementById("visitPopup");
+const visitPopupContinue = document.getElementById("visitPopupContinue");
+const visitPopupOptOut = document.getElementById("visitPopupOptOut");
 
 let items = [];
 let index = 0;
@@ -480,6 +489,28 @@ tabPractice.addEventListener("click", () => setMenuTab("practice"));
 tabSearch.addEventListener("click", () => setMenuTab("search"));
 tabAbout.addEventListener("click", () => setMenuTab("about"));
 
+visitOptToggle?.addEventListener("click", () => {
+  if (visitsSkipped()) allowVisitCounting();
+  else skipVisitCounting();
+  renderVisitOpt();
+});
+
+visitPopupContinue?.addEventListener("click", () => {
+  allowVisitCounting();
+  hideVisitPopup();
+  renderVisitOpt();
+});
+
+visitPopupOptOut?.addEventListener("click", () => {
+  skipVisitCounting();
+  hideVisitPopup();
+  renderVisitOpt();
+});
+
+fillVisitNotices();
+renderVisitOpt();
+setupVisitCounting();
+
 searchInput.addEventListener("input", renderSearch);
 
 searchInput.addEventListener("keydown", (event) => {
@@ -513,6 +544,7 @@ document.addEventListener("click", (event) => {
 
 window.addEventListener("keydown", (event) => {
   if (event.repeat) return;
+  if (visitPopup && !visitPopup.hidden) return;
   if (event.code === "Escape") {
     setMenuOpen(false);
     return;
@@ -530,6 +562,101 @@ window.addEventListener("keydown", (event) => {
     goPrevious();
   }
 });
+
+function isHostedWebApp() {
+  return location.protocol === "http:" || location.protocol === "https:";
+}
+
+function visitsSkipped() {
+  try {
+    return localStorage.getItem("skipgc") === "t";
+  } catch {
+    return false;
+  }
+}
+
+function visitsContinued() {
+  try {
+    return localStorage.getItem(STORE_VISITS_OK) === "t";
+  } catch {
+    return false;
+  }
+}
+
+function allowVisitCounting() {
+  try {
+    localStorage.removeItem("skipgc");
+    localStorage.setItem(STORE_VISITS_OK, "t");
+  } catch {}
+  countVisitIfAllowed();
+}
+
+function skipVisitCounting() {
+  try {
+    localStorage.setItem("skipgc", "t");
+  } catch {}
+}
+
+function fillVisitNotices() {
+  if (!visitNoticeTemplate) return;
+  if (visitNoticeAbout) visitNoticeAbout.replaceChildren(visitNoticeTemplate.content.cloneNode(true));
+  if (visitNoticePopup) visitNoticePopup.replaceChildren(visitNoticeTemplate.content.cloneNode(true));
+}
+
+function hideVisitPopup() {
+  if (visitPopup) visitPopup.hidden = true;
+}
+
+function showVisitPopup() {
+  if (visitPopup) visitPopup.hidden = false;
+}
+
+function countVisitIfAllowed() {
+  if (!isHostedWebApp() || visitsSkipped() || !visitsContinued()) return;
+  const send = () => {
+    if (!window.goatcounter || typeof window.goatcounter.count !== "function") return false;
+    window.goatcounter.count();
+    return true;
+  };
+  if (send()) return;
+  const timer = window.setInterval(() => {
+    if (send()) window.clearInterval(timer);
+  }, 50);
+  window.setTimeout(() => window.clearInterval(timer), 5000);
+}
+
+function setupVisitCounting() {
+  if (!isHostedWebApp()) {
+    hideVisitPopup();
+    return;
+  }
+  if (!visitsSkipped() && !visitsContinued()) {
+    showVisitPopup();
+    return;
+  }
+  hideVisitPopup();
+  countVisitIfAllowed();
+}
+
+function renderVisitOpt() {
+  const popupStatus = document.getElementById("visitPopupStatus");
+  if (!visitOptStatus || !visitOptToggle) return;
+  if (!isHostedWebApp()) {
+    visitOptStatus.textContent = "The downloadable desktop app is not counted.";
+    visitOptToggle.hidden = true;
+    return;
+  }
+  visitOptToggle.hidden = false;
+  if (visitsSkipped()) {
+    visitOptStatus.textContent = "This browser is not being counted.";
+    if (popupStatus) popupStatus.textContent = "This browser is not being counted.";
+    visitOptToggle.textContent = "Count my visits again";
+  } else {
+    visitOptStatus.textContent = "This browser is being counted.";
+    if (popupStatus) popupStatus.textContent = "This browser is being counted.";
+    visitOptToggle.textContent = "Do not count my visits";
+  }
+}
 
 function showVersion() {
   const version = window.APP_VERSION || "0.0.0.1";

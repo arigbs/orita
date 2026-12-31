@@ -20,10 +20,11 @@ const year = new Date().getFullYear();
       <ul>
         <li><a href={SITE.links.metapunkt.href}>{SITE.links.metapunkt.label}</a></li>
         <li><a href={SITE.links.dadaUniverse.href}>{SITE.links.dadaUniverse.label}</a></li>
+        <li><a href={SITE.links.issues.href}>{SITE.links.issues.label}</a></li>
         <li><a href={url('/apps/')}>Apps</a></li>
         <li><a href={url('/rss.xml')}>RSS feed</a></li>
       </ul>
     </div>
   </div>
-  <div class="wrap footer-base mono">© {year} {SITE.author} · {SITE.footerNote} · <a href={url('/about/')}>Colophon</a></div>
+  <div class="wrap footer-base mono">© {year} {SITE.author} · {SITE.footerNote} · <a href={url('/about/')}>Colophon</a> · <a href={url('/about/#visits')}>Visit counts</a></div>
 </footer>

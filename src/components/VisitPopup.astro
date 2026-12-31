@@ -1,0 +1,16 @@
+---
+import VisitNotice from './VisitNotice.astro';
+---
+<div class="visit-popup" id="visitPopup" hidden>
+  <div class="visit-popup-card" role="dialog" aria-modal="true" aria-labelledby="visitPopupTitle">
+    <h2 class="visit-popup-title" id="visitPopupTitle">Visit counts</h2>
+    <VisitNotice />
+    <div class="visit-opt-block">
+      <p class="visit-opt-status" id="visitPopupStatus">This browser is being counted.</p>
+      <div class="visit-popup-actions">
+        <button class="visit-opt" id="visitPopupOptOut" type="button">Do not count my visits</button>
+        <button class="visit-opt visit-opt-continue" id="visitPopupContinue" type="button">Continue</button>
+      </div>
+    </div>
+  </div>
+</div>

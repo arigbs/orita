@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostItem from '../components/PostItem.astro';
+import VisitNotice from '../components/VisitNotice.astro';
+import VisitControls from '../components/VisitControls.astro';
+import VisitPopup from '../components/VisitPopup.astro';
 import { getPosts, COLLECTIONS, getCollectionPosts } from '../lib/posts';
 import { SITE, url } from '../config';
 const posts = await getPosts();
@@ -28,5 +31,11 @@ const counts = await Promise.all(COLLECTIONS.map(async (c) => ({ ...c, n: (await
     ) : (
       <p class="empty">Nothing published yet.</p>
     )}
+    <section class="visit-counts-home" id="visits">
+      <h2>Visit counts</h2>
+      <VisitNotice />
+      <VisitControls />
+    </section>
   </div>
+  <VisitPopup />
 </Base>

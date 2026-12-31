@@ -1,6 +1,9 @@
 ---
 import { getEntry, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import VisitNotice from '../components/VisitNotice.astro';
+import VisitControls from '../components/VisitControls.astro';
+import VisitPopup from '../components/VisitPopup.astro';
 import { SITE, COLLECTIONS, url } from '../config';
 
 const entry = await getEntry('pages', 'about');
@@ -21,13 +24,19 @@ const { Content } = await render(entry);
         ))}
       </ul>
       <Content />
+      <h2 id="visits">Visit counts</h2>
+      <VisitNotice />
+      <VisitControls />
+      <p>Questions: <a href={SITE.links.issues.href}>{SITE.links.issues.label}</a>.</p>
       <h2>Elsewhere</h2>
       <ul>
         <li><a href={SITE.links.metapunkt.href}>{SITE.links.metapunkt.label}</a> — metapunkt.org</li>
         <li><a href={SITE.links.dadaUniverse.href}>{SITE.links.dadaUniverse.label}</a></li>
+        <li><a href={SITE.links.issues.href}>{SITE.links.issues.label}</a></li>
         <li><a href={url('/apps/')}>Apps</a> — small tools beside the archive</li>
         <li><a href={url('/rss.xml')}>Subscribe via RSS</a></li>
       </ul>
     </div>
   </article>
+  <VisitPopup />
 </Base>

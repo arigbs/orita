@@ -1,0 +1,87 @@
+---
+// Private visit counts for Oríta. Public page counters stay off.
+---
+<script is:inline>
+  window.goatcounter = { no_onload: true };
+</script>
+<script
+  is:inline
+  data-goatcounter="https://orita.goatcounter.com/count"
+  async
+  src="https://gc.zgo.at/count.js"
+></script>
+<script is:inline>
+  const STORE_VISITS_OK = 'orita_visits_ok';
+  const skipped = () => {
+    try { return localStorage.getItem('skipgc') === 't'; } catch { return false; }
+  };
+  const continued = () => {
+    try { return localStorage.getItem(STORE_VISITS_OK) === 't'; } catch { return false; }
+  };
+  const countVisitIfAllowed = () => {
+    if (skipped() || !continued()) return;
+    const send = () => {
+      if (!window.goatcounter || typeof window.goatcounter.count !== 'function') return false;
+      window.goatcounter.count();
+      return true;
+    };
+    if (send()) return;
+    const timer = window.setInterval(() => {
+      if (send()) window.clearInterval(timer);
+    }, 50);
+    window.setTimeout(() => window.clearInterval(timer), 5000);
+  };
+  const allowVisitCounting = () => {
+    try {
+      localStorage.removeItem('skipgc');
+      localStorage.setItem(STORE_VISITS_OK, 't');
+    } catch {}
+    countVisitIfAllowed();
+  };
+  const skipVisitCounting = () => {
+    try { localStorage.setItem('skipgc', 't'); } catch {}
+  };
+  const renderVisitOpt = () => {
+    const status = document.getElementById('visitOptStatus');
+    const toggle = document.getElementById('visitOptToggle');
+    if (!status || !toggle) return;
+    if (skipped()) {
+      status.textContent = 'This browser is not being counted.';
+      toggle.textContent = 'Count my visits again';
+    } else {
+      status.textContent = 'This browser is being counted.';
+      toggle.textContent = 'Do not count my visits';
+    }
+  };
+  const hideVisitPopup = () => {
+    const popup = document.getElementById('visitPopup');
+    if (popup) popup.hidden = true;
+  };
+  const showVisitPopup = () => {
+    const popup = document.getElementById('visitPopup');
+    if (popup) popup.hidden = false;
+  };
+
+  document.getElementById('visitOptToggle')?.addEventListener('click', () => {
+    if (skipped()) allowVisitCounting();
+    else skipVisitCounting();
+    renderVisitOpt();
+  });
+  document.getElementById('visitPopupContinue')?.addEventListener('click', () => {
+    allowVisitCounting();
+    hideVisitPopup();
+    renderVisitOpt();
+  });
+  document.getElementById('visitPopupOptOut')?.addEventListener('click', () => {
+    skipVisitCounting();
+    hideVisitPopup();
+    renderVisitOpt();
+  });
+
+  renderVisitOpt();
+  if (document.getElementById('visitPopup') && !skipped() && !continued()) showVisitPopup();
+  else {
+    hideVisitPopup();
+    countVisitIfAllowed();
+  }
+</script>

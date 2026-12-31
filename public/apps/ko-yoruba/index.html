@@ -69,6 +69,13 @@
         <p>Click Play to hear a word. Hold Play for the next word. Use the word bar to move through the five groups.</p>
         <p>Search in Yorùbá if you know the spelling and want the pronunciation. Search in English to find the nearest words in this list.</p>
         <p>Download builds from the <a href="https://github.com/arigbs/ko-yoruba/releases" target="_blank" rel="noopener noreferrer">releases page</a>.</p>
+        <p>Questions: <a href="https://github.com/arigbs/ko-yoruba/issues" target="_blank" rel="noopener noreferrer">GitHub issues</a>.</p>
+        <h3 class="menu-subhead">Visit counts</h3>
+        <div class="visit-notice" id="visitNoticeAbout"></div>
+        <div class="visit-opt-block">
+          <p class="visit-opt-status" id="visitOptStatus"></p>
+          <p><button class="visit-opt" id="visitOptToggle" type="button">Do not count my visits</button></p>
+        </div>
       </section>
 
       <div class="menu-brand">
@@ -83,7 +90,7 @@
       <h1 class="yoruba" id="yoruba">…</h1>
       <p class="english" id="english"></p>
       <button class="action" id="action" type="button">Play</button>
-      <p class="hint">Click to hear the word. Hold for the next word.</p>
+      <p class="hint">Click to hear the word. Press, hold, then release for the next word.</p>
     </main>
 
     <footer class="brand">
@@ -110,8 +117,34 @@
     </footer>
 
     <audio id="player" preload="auto"></audio>
+    <div class="visit-popup" id="visitPopup" hidden>
+      <div class="visit-popup-card" role="dialog" aria-modal="true" aria-labelledby="visitPopupTitle">
+        <h2 class="visit-popup-title" id="visitPopupTitle">Visit counts</h2>
+        <div class="visit-notice" id="visitNoticePopup"></div>
+        <div class="visit-opt-block">
+          <p class="visit-opt-status" id="visitPopupStatus">This browser is being counted.</p>
+          <div class="visit-popup-actions">
+            <button class="visit-opt" id="visitPopupOptOut" type="button">Do not count my visits</button>
+            <button class="visit-opt visit-opt-continue" id="visitPopupContinue" type="button">Continue</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <template id="visitNoticeTemplate">
+      <p>Visits to the hosted web app are counted with <a href="https://www.goatcounter.com/" target="_blank" rel="noopener noreferrer">GoatCounter</a>. Location is only tracked to the extent of country each visit originates from. The counts cover both the url for the hosted web app and for the rest of Oríta.</p>
+      <p>GoatCounter sets no cookies. It receives the page request, including IP address and browser details, then keeps aggregate counts. The IP address is not stored and unique visits are estimated for up to eight hours.</p>
+      <p>The downloadable desktop app is not counted by GoatCounter though GitHub provides downloads counts. You can stop this browser from being counted on the hosted web app and on Oríta. The choice is stored only in this browser, as a local preference and can be changed by visiting this notice in About.</p>
+    </template>
     <script src="version.js"></script>
     <script src="assets/inventory.js"></script>
     <script src="app.js"></script>
+    <script>
+      window.goatcounter = { no_onload: true };
+    </script>
+    <script
+      data-goatcounter="https://orita.goatcounter.com/count"
+      async
+      src="https://gc.zgo.at/count.js"
+    ></script>
   </body>
 </html>

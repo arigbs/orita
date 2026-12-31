@@ -20,7 +20,7 @@ Thus activated, the archive now animates as a live one and would grow from there
 
 ## Portable by design
 
-Oríta is a static site: plain Markdown files in a Git repository, built with [Astro](https://astro.build) into HTML that any web host can serve. Search runs entirely in the browser through [Pagefind](https://pagefind.app). Sharing uses plain links — no API keys, no tracking scripts — and every post gets an editorial share card generated at build time. Moving to another host is intentionally made trivial, so you may encounter this crossroads at another place, at another time.
+Oríta is a static site: plain Markdown files in a Git repository, built with [Astro](https://astro.build) into HTML that any web host can serve. Search runs entirely in the browser through [Pagefind](https://pagefind.app). Sharing uses plain links, with no API keys. Every post gets an editorial share card generated at build time. Moving to another host is intentionally made trivial, so you may encounter this crossroads at another place, at another time.
 
 ## Colophon
 

@@ -20,6 +20,10 @@
     "source": {
       "label": "Source on GitHub",
       "href": "https://github.com/arigbs/orita"
+    },
+    "issues": {
+      "label": "GitHub issues",
+      "href": "https://github.com/arigbs/orita/issues"
     }
   },
   "collections": [
